@@ -112,11 +112,12 @@ Pet Capsule-hoitokotiyrittäjä ?
 
 ### Välineet ja vehkeet:
 
-# Viranomainen 1
+
+
+
+# Aktivisti 1
 
 ![](https://openclipart.org/image/300px/svg_to_png/161701/oldmanandabook.png&disposition=attachment)
-
-### Aktivisti 1
 
 Kalervo Pulsu
 Kalervo on 60-vuotias , joka harrastaa kalastusta ja on myös innokas metsämies.
