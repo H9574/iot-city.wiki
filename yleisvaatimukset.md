@@ -1,11 +1,14 @@
-## Vaatimukset
+## Yleiset vaatimukset
 
+| Komponentti | Mikä |
+|:--:|:--:|
+| - | - |
 
-Toiminnalliset
+Toiminnalliset vaatimukset
 
 Id | osa-alue | kuvaus
 | :-: | :-: | :-: | 
-| - | - | - | 
+| GenReq1000 | Mittarisimulaattori | - | 
 | - | - | - | 
 | - | - | - | 
 | - | - | - | 
