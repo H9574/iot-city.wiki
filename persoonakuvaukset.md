@@ -5,7 +5,7 @@
 
 Simo Selin
 
-![](https://openclipart.org/image/800px/svg_to_png/194882/old-man-corncob-pipe.png&disposition=attachment)
+![](https://openclipart.org/image/300px/svg_to_png/194882/old-man-corncob-pipe.png&disposition=attachment)
 
 (OKM, ELY-keskus, KS-Liitto,…)
 Hän on 55 vuotias valtiotieteen maisteri. Hän toimii erityisasiantuntijan tms. tehtävissä ja raportoi Valvirialle turvallisuus/hygienia tarkastuksista. Simo asuu kaupungissa. Hän hölkkää ja käy vaimon kanssa joskus konserteissa. Hän on aktiivinen eläinoikeusaktiivi. Valtion aluehallinnon ja hallinnon muutos on suuri kiinnostuksen kohde. 
