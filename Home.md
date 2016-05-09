@@ -101,14 +101,14 @@ Tässä kappaleessa kuvataan kuka on kiinnostunut CityIOT-palvelusta tai haluaa 
 
 Tunnistetut persoonat, joiden avulla palvelua kehitetään.  
 
-  * [Asukas 1](profiilikuvaukset), 
-  * [Asentaja 1](), 
-  * [Asentaja 2](), 
-  * [Ympäristötarkastaja](), 
-  * [Viranomainen 1](), 
-  * [Valvoja 1](), 
-  * [Aktivisti 1 ](), 
-  * [Palvelun kehittäjät](),
+  * [Asukas 1](persoonakuvaukset) 
+  * [Asentaja 1](persoonakuvaukset) 
+  * [Asentaja 2](persoonakuvaukset) 
+  * [Ympäristötarkastaja](persoonakuvaukset) 
+  * [Viranomainen 1](persoonakuvaukset) 
+  * [Valvoja 1](persoonakuvaukset) 
+  * [Aktivisti 1 ](persoonakuvaukset) 
+  * [Palvelun kehittäjät](persoonakuvaukset)
   * [ 
 
 Muut  
