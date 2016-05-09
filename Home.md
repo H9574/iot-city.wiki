@@ -83,11 +83,11 @@ Aikataulu on suuntaa antava ja tulee muuttumaan ajan kuluesa
 
 ### Sidosryhmät (Stakeholders)
 
-* https://en.wikipedia.org/wiki/Stakeholder_analysis
-* [Mikä ihmeen sidosryhmä?](https://fi.wikipedia.org/wiki/Sidosryhm%C3%A4)
-* Kuka on kiinnostunut tuotteesta tai kenellä on sanansa sanottavana liittyen tuotteen kehittämiseen ?
+Tässä kappaleessa kuvataan kuka on kiinnostunut CityIOT-palvelusta tai haluaa olla vaikuttamassa sen kehittämiseen?
 
-Sidosryhmät (esimerkkejä)
+
+
+### Tunnistetut sidosryhmät
 
 * JAMK ohjelmisto-, verkko-, media- ja kybertekniikan osastot 
 * Digia 
@@ -97,23 +97,23 @@ Sidosryhmät (esimerkkejä)
 * Challenge Factory 2016-ryhmä 
 * Muut alan yritykset
 
-## Persoonat (Personanas)
+### Palveluun liittyvät toimijat/persoonat (Personanas)
 
-Tunnistetut asiakasprofiilit, joiden avulla palvelua kehitetään.  
+Tunnistetut persoonat, joiden avulla palvelua kehitetään.  
 
-
-  * [Asiakas 1](), Mauno Mainio, 67, eläkeläinen, , kotosin Pohjois-Savosta (Matematiikan opettaja)
-  * [Asiakas 2](), Riku Rikas, 30, IT Yrittäjä, asuinpaikka tuntematon, kotoisin nomands land 
-  * [Asiakas 3](), Siiri Koikkalainen 99, suurmummo, Hankasalmi, (Sokea)
-  * [Asiakas 4](), John Rambu, 55, tuntematon, Helsinki, (Bad Man)
-  * [Asentaja 1](), Mauno Teräs, 29, Helsinki (Serviceman)
-  * [Asentaja 2](), Mauno Teräs, 29, Helsinki (Serviceman)
-  * [Ylläpito 1](), Jamppa Jauhola, 35, Helsinki ()
-  * [Ylläpito 2](), Jaana Simola, 31, Joensuu ()
-  * [Verkkoasiantuntija 1](), Kalle Kajaus, 26 ()
+  * [Asukas 1](profiilikuvaukset), 
+  * [Asentaja 1](), 
+  * [Asentaja 2](), 
+  * [Ympäristötarkastaja](), 
+  * [Viranomainen 1](), 
+  * [Valvoja 1](), 
+  * [Aktivisti 1 ](), 
+  * [Palvelun kehittäjät](),
   * [ 
-  
 
+Muut  
+
+  * [Mittalaite - HW ?](), John Rambu, 55, tuntematon, Helsinki, (Bad Man)
 
 ## Sidosryhmäkartta (Stakeholder map)
 
