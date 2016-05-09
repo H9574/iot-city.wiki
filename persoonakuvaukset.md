@@ -1,6 +1,52 @@
 ## CITY IOT-sidosryhmä persoonat:
 
 
+### Asukas 2
+
+Simo Selin
+
+(OKM, ELY-keskus, KS-Liitto,…)
+Hän on 55 vuotias valtiotieteen maisteri. Hän toimii erityisasiantuntijan tms. tehtävissä ja raportoi Valvirialle turvallisuus/hygienia tarkastuksista. Simo asuu kaupungissa. Hän hölkkää ja käy vaimon kanssa joskus konserteissa. Hän on aktiivinen eläinoikeusaktiivi. Valtion aluehallinnon ja hallinnon muutos on suuri kiinnostuksen kohde. 
+
+Simolla on rotukoira Aasian hirvikoira Kalle, ja kääpiösnautseri Köntsä 
+
+### Arvot  
+
+Konservatiivinen, mutta kiinnostunut teknologiasta
+
+### Ryhmä/segmentti:
+
+Viranomainen
+
+### Välineet ja vehkeet:
+
+Käytössä yleensä kannettava tietokone (PC)
+
+
+
+# Asukas 2
+
+![](https://openclipart.org/image/300px/svg_to_png/179839/man-with-sleepy-face.png&disposition=attachment)
+
+## Persoona
+
+  * Olga Tammimäki
+  * Olga on 36-vuotias toimintaterapia opiskelija. Hän on alanvaihtaja, sillä hän on aikaisemmalta ammatiltaan artesaani, 
+mutta alan töitä on ollut todella vaikea saada. Toisaalta vuodet ovat vierähtäneet lasten kanssa kotona, mutta nyt kun nuorinkin on koulussa, on aika miettiä omaa ammatillista tulevaisuutta. Olga asuu Petäjävedellä omakotitalossa. Hän harrastaa omavarasitaloutta ja pitää eettisyyttä merkittävänä tekijänä. Tammimäen suvulla on maatila, joka on ollut tyhjillään viimeiset 10 vuotta. Tilalle olisi hyvä löytää uutta käyttöä.
+
+  * Arvo: Avoin etsijä
+
+### Ryhmä/segmentti:
+
+Mahdollinen PetCapsule-yrittäjä
+
+
+
+### Välineet ja vehkeet:
+
+Googlen käyttö ja dokumenttien kirjoittelu sujuu. Puhelin aplikaatioita tarpeen mukaan. 
+
+
 
 # Asentaja 1
 
@@ -25,58 +71,7 @@ Mahdollinen asiakas
 Töissä käytössä monipuoliset tietotekniset välineet. Kotona paljon viihde-elektroniikkaa joissa käytetään suoratoistopalveluita. Harrastusmielessä on tehnyt myös joitain kotiautomaatiosovelluksia
 
 
-
-# Persoona 2
-
-![](https://openclipart.org/image/300px/svg_to_png/179839/man-with-sleepy-face.png&disposition=attachment)
-
-## Persoona
-
-  * Olga Tammimäki
-  * Olga on 36-vuotias toimintaterapia opiskelija. Hän on alanvaihtaja, sillä hän on aikaisemmalta ammatiltaan artesaani, 
-mutta alan töitä on ollut todella vaikea saada. Toisaalta vuodet ovat vierähtäneet lasten kanssa kotona, mutta nyt kun nuorinkin on koulussa, on aika miettiä omaa ammatillista tulevaisuutta. Olga asuu Petäjävedellä omakotitalossa. Hän harrastaa omavarasitaloutta ja pitää eettisyyttä merkittävänä tekijänä. Tammimäen suvulla on maatila, joka on ollut tyhjillään viimeiset 10 vuotta. Tilalle olisi hyvä löytää uutta käyttöä.
-
-  * Arvo: Avoin etsijä
-
-### Ryhmä/segmentti:
-
-Mahdollinen PetCapsule-yrittäjä
-
-
-
-### Välineet ja vehkeet:
-
-Googlen käyttö ja dokumenttien kirjoittelu sujuu. Puhelin aplikaatioita tarpeen mukaan. 
-
-
-
-
-# Persoona 3
-
-![](https://openclipart.org/image/300px/svg_to_png/201539/diamonds-and-money.png&disposition=attachment)
-
-### Persoona
-
-Simo Selin
-
-(OKM, ELY-keskus, KS-Liitto,…)
-Hän on 55 vuotias valtiotieteen maisteri. Hän toimii erityisasiantuntijan tms. tehtävissä ja raportoi Valvirialle turvallisuus/hygienia tarkastuksista. Simo asuu kaupungissa. Hän hölkkää ja käy vaimon kanssa joskus konserteissa. Hän on aktiivinen eläinoikeusaktiivi. Valtion aluehallinnon ja hallinnon muutos on suuri kiinnostuksen kohde. 
-
-Simolla on rotukoira Aasian hirvikoira Kalle, ja kääpiösnautseri Köntsä 
-
-### Arvot  
-
-Konservatiivinen, mutta kiinnostunut teknologiasta
-
-### Ryhmä/segmentti:
-
-Viranomainen
-
-### Välineet ja vehkeet:
-
-Käytössä yleensä kannettava tietokone (PC)
-
-# Persoona 4
+# Asentaja 2
 
 ![](https://openclipart.org/image/300px/svg_to_png/62575/1274679653.png&disposition=attachment)
 
@@ -99,44 +94,44 @@ Mahdollinen PetCapsule-asiakas
 
 Vehkeet kunnossa!
 
-# Persoona 5
 
-![](https://openclipart.org/image/300px/svg_to_png/181752/womanmoney.png&disposition=attachment)
 
-### Persoona
+# Valvoja 1 
+
+![](https://openclipart.org/image/300px/svg_to_png/201539/diamonds-and-money.png&disposition=attachment)
+
 
 Maija Laatikka
 Maija on 34-vuotias 
-tilapalveluasiantuntija 
-Latopolis Oy tilapalvelu-
-yhtiössä. Maija asuu Jyväskylässä harrastaa rivitanssia ja viinin tekoa, joista julkaisee blogia. 
-Vapaa-ajallaan hän myös lenkittää naapurien koira, koska omistajat ovat vanhoja ihmisiä-
+CityIOT-tilannekuvapalveluasiantuntija 
+Maija asuu Jyväskylässä harrastaa rivitanssia ja viinin tekoa, joista julkaisee blogia. 
+Vapaa-ajallaan hän myös lenkittää naapurien koira, koska omistajat ovat vanhoja ihmisiä
 
 Arvo: Sijoittuu arvokeskiöön
 
 ### Ryhmä/segmentti:
 
+* CITY-IOT palvelunvalvoja
+
 Pet Capsule-hoitokotiyrittäjä ?
 
 ### Välineet ja vehkeet:
 
-# Persoona 6
+# Viranomainen 1
 
 ![](https://openclipart.org/image/300px/svg_to_png/161701/oldmanandabook.png&disposition=attachment)
 
 ### Persoona
 
 Kalervo Pulsu
-Kalervo on 72-vuotias eläkeläinen, joka harrastaa kalastusta ja on myös innokas metsämies.
+Kalervo on 60-vuotias , joka harrastaa kalastusta ja on myös innokas metsämies.
 Metsästyskaverina Kalervolla on verikoira Keijo. Keijo mekkaloi luonteensa mukaisesti äänekkäästi hakkuen, joten sille on rakennettu äänieristetty häkki. Keijo on myös innokas järsimään ympäristöään. Kalervolla on todettu värisokeus, joka joissain tilanteissa hankaloittaa elämää.   
 
 ### Ryhmä/segmentti:
 
-Mahdollinen Pet Capsule-käyttäjä
+Ympäristöaktiivi
 
 ### Välineet ja vehkeet:
-
-HoundDog-tutkapanta ja puhelin aplikaatio (Android)
 
 # Persoona 7
 
