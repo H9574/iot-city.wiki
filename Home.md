@@ -79,7 +79,7 @@ Aikataulu on suuntaa antava ja tulee muuttumaan ajan kuluesa
 
 ## Palvelun/ohjelmiston tunnistetut sidosryhmät ja asiakkaat (Stakeholders and customers) 
 
-![](https://www.lucidchart.com/publicSegments/view/07c5df59-2837-4014-b5f4-ffa5642505fb/image.png)
+
 
 ### Sidosryhmät (Stakeholders)
 
@@ -113,13 +113,20 @@ Tunnistetut persoonat, joiden avulla palvelua kehitetään.
 
 Muut  
 
-  * [Mittalaite - HW ?](), John Rambu, 55, tuntematon, Helsinki, (Bad Man)
+  * [Mittalaite - HW ?]()
 
-## Sidosryhmäkartta (Stakeholder map)
+## Sidosryhmäkartta persoonan näkökulmasta (Stakeholder map)
 
-![](https://www.lucidchart.com/publicSegments/view/afbaa205-0924-40f8-a0a1-96e281aafcf5/image.png)
+![](https://www.lucidchart.com/publicSegments/view/07c5df59-2837-4014-b5f4-ffa5642505fb/image.png)
 
 ## Yleinen palvelun asiakaspolku (General Customer Journey)
+
+Asentaja1 asentaa putkistoon mittauspisteen, joka kerää seuraavia parametrejä:
+
+* Virtausnopeus litraa/h
+* Vedenkorkeus (0-100%)
+* Viemäriputken halkaisija (5-150cm)
+* Sijainti
 
 
 Tulossa!
