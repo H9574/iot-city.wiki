@@ -91,14 +91,14 @@ Vehkeet kunnossa!
 
 
 
-# Valvoja 1 
+# Palveluvalvoja 1 
 
-![](https://openclipart.org/image/300px/svg_to_png/201539/diamonds-and-money.png&disposition=attachment)
+![](https://openclipart.org/image/300px/svg_to_png/167072/Serious-woman.png&disposition=attachment)
 
 
 Maija Laatikka
 Maija on 34-vuotias 
-CityIOT-tilannekuvapalveluasiantuntija 
+CityIOT-tilannekuvapalvelun ylläpitäjä 
 Maija asuu Jyväskylässä harrastaa rivitanssia ja viinin tekoa, joista julkaisee blogia. 
 Vapaa-ajallaan hän myös lenkittää naapurien koira, koska omistajat ovat vanhoja ihmisiä
 
