@@ -79,6 +79,7 @@ Aikataulu on suuntaa antava ja tulee muuttumaan ajan kuluesa
 
 ## Palvelun/ohjelmiston tunnistetut sidosryhmät ja asiakkaat (Stakeholders and customers) 
 
+![](https://www.lucidchart.com/publicSegments/view/07c5df59-2837-4014-b5f4-ffa5642505fb/image.png)
 
 ### Sidosryhmät (Stakeholders)
 
