@@ -149,7 +149,7 @@ CityIOT-palvelun hyödyntäjä
 
 # Uhka
 
-### Marko "sikapoika26" Rempola   1
+### Marko "sikapoika26" Rempola 
 
 ![](https://openclipart.org/image/300px/svg_to_png/4990/johnny-automatic-Little-Tommy-Grace.png&disposition=attachment)
 
@@ -179,7 +179,7 @@ Arvo: Jänikset maailman kartalle!
 
 ### Ryhmä/segmentti:
 
-Pet Capsule-palvelun käyttäjä ? 
+ 
 
 ### Välineet ja vehkeet:
 
