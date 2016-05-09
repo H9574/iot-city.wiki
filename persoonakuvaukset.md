@@ -130,11 +130,11 @@ Ympäristöaktiivi
 
 # Ympäristöviranomainen 
 
-![](https://openclipart.org/image/300px/svg_to_png/222252/feels.png&disposition=attachment)
+![](https://openclipart.org/image/300px/svg_to_png/127939/Himself.png&disposition=attachment)
 
 ### Persoona
 
-Mauri "Sad Frog" L****n 
+Mauri Loikkanen 
 
 Mauri on 49-vuotias tilastotieteen ja psykologian opiskelija, joka opintojen ja erinäisten polkujen myötä siirty työskentelemään kaupungin ympäristötarkastajana. Mauri koostaa kaupungin verkkosivustolle erilaisia asuinympäristön tilaan liittyviä raportteja.
 
@@ -146,7 +146,7 @@ CityIOT-palvelun hyödyntäjä
 
 ### Välineet ja vehkeet:
 
-
+# Uhka
 
 ### Marko "sikapoika26" Rempola   1
 
@@ -154,16 +154,11 @@ CityIOT-palvelun hyödyntäjä
 
 ### Persoona
 
-Jamppa K. Ukka  
+Marko oli aloitteleva kukkakauppayrittäjä, jonka sai myrkytyksen tuntemattomasta kasvista. Tämän seurauksena pahantekeminen muuntui hänellä primääritarpeekseen.
 
-Jamppa on 41-vuotias kukkakauppayrittäjä, jonka sai myrkytyksen tuntemattomasta kasvista. Myrkytyksen seurauksena hän joutui vuodelepoon kuukauden ajaksi (sairaalaan). Juuri nyt Jamppa ei pysyt käyttämään kun oikeaa vasenta kättään, muuten kroppa on turta.
-Jampalla on kotonaan viisi frettiä. (Rambo, Jambo, Sampo, Mambo ja Touko), joita pitää hoitaa päivittäin. Jamppa on saanut avukseen naapurin Jaskan, joka käy päivittäin hoitamassa otukset.  
-
-Arvo: Elämässä tärkeää ovat ystävät ja eläimet
+Arvo: Elämässä tärkeää saada paljon aikaan.... ?
 
 ### Ryhmä/segmentti:
-
-Pet Capsule-palvelun käyttäjä 
 
 ### Välineet ja vehkeet:
 
