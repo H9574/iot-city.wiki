@@ -1,10 +1,6 @@
 ## Yleiset vaatimukset
 
-| Komponentti | Mikä |
-|:--:|:--:|
-| - | - |
 
-Toiminnalliset vaatimukset
 
 Id | osa-alue | kuvaus
 | :-: | :-: | :-: | 
