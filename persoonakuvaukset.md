@@ -155,31 +155,33 @@ CityIOT-palvelun hyödyntäjä
 
 ### Persoona
 
-Marko oli aloitteleva kukkakauppayrittäjä, jonka sai myrkytyksen tuntemattomasta kasvista. Tämän seurauksena pahantekeminen muuntui hänellä primääritarpeekseen.
+Marko oli aloitteleva kukkakauppayrittäjä, jonka sai myrkytyksen tuntemattomasta kasvista. Tämän seurauksena pahantekeminen muuntui hänellä primääritarpeekseen. Viettää paljon aikaa sängyssään..
 
-Arvo: Elämässä tärkeää saada paljon aikaan.... ?
+Arvo: Elämässä tärkeää saada paljon aikaan....?
 
 ### Ryhmä/segmentti:
+
+Paskaks kaikki!
 
 ### Välineet ja vehkeet:
 
-Jamppa pysyy käyttämään iPadiä, joka on vuoteen vieressä
+Jamppa pysyy käyttämään iPadiä, joka on aina vuoteen vieressä
 
-# Persoona 9
+# Sijoittaja
 
-![](https://openclipart.org/image/300px/svg_to_png/81991/knitting-granny.png&disposition=attachment)
+![](https://openclipart.org/image/300px/svg_to_png/161707/womanshappyface.png&disposition=attachment)
 
 ### Persoona
 
-Eliisa Avanto
+Eliisa Awardson
 
-Eliisa on 85-vuotias vanharouva, joka harrastaa kudontaa. Eliisa oli nuoruudessaan töissä Berliinin eläintarhassa, josta hänelle jäi into huolehtia eläimistä. Lastenlapset tuovat usein otuksiaan Eliisan luo hoitoon, koska hänelle siitä on pelkästään iloa. Lapset ovat kuitenkin hieman huolestuneita, mitä otuksille ja Eliisalle kuuluu. Eliisa itse ei perusta liian hienoista välineistä, mutta pitää esim. videopuhelua mukavana ajatuksena (kunhan hän itse saa päättää!)
+Eliisa on 85-vuotias vanharouva, joka harrastaa sijoitustoimintaa. Eliisa oli nuoruudessaan töissä Berliinin eläintarhassa, josta hänelle jäi into huolehtia eläimistä. Ympäristön merkitys on hänelle tärkeä, kun hän valitsee sijoituskohteensa.
 
-Arvo: Jänikset maailman kartalle!
+Arvo: Sijoittaminen on arvo sinänsä!
 
 ### Ryhmä/segmentti:
 
- 
+Sijoittaa palveluun
 
 ### Välineet ja vehkeet:
 
