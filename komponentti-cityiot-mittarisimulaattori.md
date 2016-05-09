@@ -1,4 +1,4 @@
-# Ominaisuus XXXXXXX
+# Komponentti CityIOT
 
 * Ominaisuuden vastuuhenkilö: Marko Polo
 * Status (Ehdotus/Hyväksytty/Hylätty)
