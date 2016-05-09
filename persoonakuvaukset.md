@@ -2,7 +2,7 @@
 
 
 
-# Persoona 1
+# Asentaja 1
 
 ![](https://openclipart.org/image/300px/svg_to_png/219445/Young.png&disposition=attachment)
 
@@ -28,7 +28,7 @@ Töissä käytössä monipuoliset tietotekniset välineet. Kotona paljon viihde-
 
 # Persoona 2
 
-![](https://openclipart.org/image/300px/svg_to_png/315/TheresaKnott-worldlabel-ladyface.png&disposition=attachment)
+![](https://openclipart.org/image/300px/svg_to_png/179839/man-with-sleepy-face.png&disposition=attachment)
 
 ## Persoona
 
