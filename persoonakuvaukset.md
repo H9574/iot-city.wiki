@@ -1,7 +1,7 @@
 ## CITY IOT-sidosryhmä persoonat:
 
 
-### Asukas 2
+### Viranomainen 1
 
 Simo Selin
 
@@ -24,7 +24,7 @@ Käytössä yleensä kannettava tietokone (PC)
 
 
 
-# Asukas 2
+# Asukas 1
 
 ![](https://openclipart.org/image/300px/svg_to_png/179839/man-with-sleepy-face.png&disposition=attachment)
 
@@ -121,7 +121,7 @@ Pet Capsule-hoitokotiyrittäjä ?
 
 ![](https://openclipart.org/image/300px/svg_to_png/161701/oldmanandabook.png&disposition=attachment)
 
-### Persoona
+### Aktivisti 1
 
 Kalervo Pulsu
 Kalervo on 60-vuotias , joka harrastaa kalastusta ja on myös innokas metsämies.
@@ -133,7 +133,7 @@ Ympäristöaktiivi
 
 ### Välineet ja vehkeet:
 
-# Persoona 7
+# Ympäristöviranomainen 
 
 ![](https://openclipart.org/image/300px/svg_to_png/222252/feels.png&disposition=attachment)
 
@@ -141,19 +141,19 @@ Ympäristöaktiivi
 
 Mauri "Sad Frog" L****n 
 
-Mauri on 29-vuotias tilastotieteen ja psykologian opiskelija, jonka opinnot ovat jääneet taka-alalle. Elämään on tullut "haastetta" liittymällä osaksi monikansallista "Ases of spaces"-krakkeri ryhmää. Tilatut hyökkäykset kuuluvat Maurin toimenkuvaan.
+Mauri on 49-vuotias tilastotieteen ja psykologian opiskelija, joka opintojen ja erinäisten polkujen myötä siirty työskentelemään kaupungin ympäristötarkastajana. Mauri koostaa kaupungin verkkosivustolle erilaisia asuinympäristön tilaan liittyviä raportteja.
 
-Arvo: Jos joku maksaa niin tämä poika jaksaa..
+Arvo: Tarkka tieto on jokaisen oikeus
 
 ### Ryhmä/segmentti:
 
-Pet Capsule-palvelun väärinkäyttäjä
+CityIOT-palvelun hyödyntäjä
 
 ### Välineet ja vehkeet:
 
-I am Avatar!!
 
-# Persoona 8
+
+### Marko "sikapoika26" Rempola   1
 
 ![](https://openclipart.org/image/300px/svg_to_png/4990/johnny-automatic-Little-Tommy-Grace.png&disposition=attachment)
 
