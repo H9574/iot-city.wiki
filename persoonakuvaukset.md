@@ -1,7 +1,7 @@
 ## CITY IOT-sidosryhmä persoonat:
 
 
-### Viranomainen 1
+# Viranomainen 1
 
 Simo Selin
 
@@ -32,23 +32,18 @@ Käytössä yleensä kannettava tietokone (PC)
 
 ## Persoona
 
-  * Olga Tammimäki
-  * Olga on 36-vuotias toimintaterapia opiskelija. Hän on alanvaihtaja, sillä hän on aikaisemmalta ammatiltaan artesaani, 
-mutta alan töitä on ollut todella vaikea saada. Toisaalta vuodet ovat vierähtäneet lasten kanssa kotona, mutta nyt kun nuorinkin on koulussa, on aika miettiä omaa ammatillista tulevaisuutta. Olga asuu Petäjävedellä omakotitalossa. Hän harrastaa omavarasitaloutta ja pitää eettisyyttä merkittävänä tekijänä. Tammimäen suvulla on maatila, joka on ollut tyhjillään viimeiset 10 vuotta. Tilalle olisi hyvä löytää uutta käyttöä.
-
-  * Arvo: Avoin etsijä
+  * Karel Tammimäki
+  * Karel on 46-vuotias toimintaterapia opiskelija. Hän on alanvaihtaja, sillä hän on aikaisemmalta ammatiltaan artesaani, 
+mutta alan töitä on ollut todella vaikea saada. Toisaalta vuodet ovat vierähtäneet lasten kanssa kotona, mutta nyt kun nuorinkin on koulussa, on aika miettiä omaa ammatillista tulevaisuutta. Karel asuu Petäjävedellä omakotitalossa. Hän harrastaa omavaraistaloutta ja pitää eettisyyttä merkittävänä tekijänä. Tammimäen suvulla on maatila, joka on ollut tyhjillään viimeiset 10 vuotta. Tilalle olisi hyvä löytää uutta käyttöä. Suuri ongelma viemäröinnin ratkaisu, joka tulee maksamaan aika paljon.
 
 ### Ryhmä/segmentti:
 
-Mahdollinen PetCapsule-yrittäjä
-
-
+  * Arvo: Avoin etsijä
+   
 
 ### Välineet ja vehkeet:
 
 Googlen käyttö ja dokumenttien kirjoittelu sujuu. Puhelin aplikaatioita tarpeen mukaan. 
-
-
 
 # Asentaja 1
 
@@ -66,7 +61,7 @@ Jarmolla on kolme Seroki-kissaa (Vamppi, Skepa ja Jarna)
 
 ### Ryhmä/segmentti:
 
-Mahdollinen asiakas
+* Asentaa CityIOT-järjestelmään mittapisteitä tilauksen mukaan
 
 ### Välineet ja vehkeet:
 
@@ -86,11 +81,9 @@ jälkeen hän meni töihin. Hän on ollut vuokrafirman listoilla ja
 tehnyt erilaisia hanttihommia. Matiaksella harrastaa eksoottisiä eläimiä varaani ja hämähäkki kuuluvat kalustoon.
 Arvo: uskalikko
 
-
-
 ### Ryhmä/segmentti:
 
-Mahdollinen PetCapsule-asiakas
+* Asentaa CityIOT-järjestelmään mittapisteitä tilauksen mukaan hankaliin olosuhteisiin... ?
 
 ### Välineet ja vehkeet:
 
