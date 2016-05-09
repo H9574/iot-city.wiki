@@ -21,14 +21,14 @@ Sisällysluettelo
 ## Johdatus
 
 Tämän vaatimusmäärittelydokumentti sisältää tarvittavia tietoja IOT-haasteen toteuttamiseen.    
-IOT-haaste (City IOT) on JAMKin Challenge Factory 2016-tiimille annettu tehtävä, joka ratkaistaan kesän aikana.
+IOT-haaste (IOT-City on JAMKin Challenge Factory 2016-tiimille annettu tehtävä, joka ratkaistaan kesän aikana.
 Voit lukea lisää Challenge Factorystä [täältä](jamk-it.github.io/challenge_factory).
 
-Tavoitteena em. tehtävän annolla on kerätä yhteen IOT-ratkaisuista kiinnostuneet yhteisöt ja opiskelijat. Yhdessä rakentaen ja ongelmia ratkoen opimme mitä kuuluu IOT-palvelujen maailmaan. 
+Tavoitteena em. tehtävän annolla on kerätä yhteen aiheesta kiinnostuneet yhteisöt ja opiskelijat. Yhdessä rakentaen ja ongelmia ratkoen opimme mitä kuuluu IOT-palvelujen maailmaan. 
 
 ### Lyhyt tuote/palvelukuvaus/asiakastarina
 
-City IOT-palvelu on lyhyesti referenssitoteutus IOT-järjestelmästä, jonka avulla voidaan kerätä erilaista mittaustietoa kuvitteellisen kaupungin alueelta. Lähtökohtaisesti on tavoite kerätä mittaustietoa liittyen viemärijärjestelmään.
+IOTCity-palvelu on lyhyesti referenssitoteutus järjestelmästä, jonka avulla voidaan kerätä erilaista mittaustietoa kuvitteellisen kaupungin alueelta. Lähtökohtaisesti on tavoite kerätä mittaustietoa liittyen viemärijärjestelmään.
 
 Esimerkkeinä mitattavista parametereistä ovat virtausmäärä, vedenkorkeus ja eri hälytystasot. Palvelun toimiala on valittu mielivaltaisesti tilaajan omassa päässä, mutta pitäen mielessä todelliset ongelmat. Tehtäväannon on tarkoitus johdattaa opiskelijat tutustumaan IOT-ongelmakenttään kokonaisuutena, eikä pelkästään yksittäiseen osa-alueeseen. 
 
@@ -38,7 +38,7 @@ Palvelun toteuttaminen perustuu muutamien jo olemassa olevien ohjelmistojen yhte
 
 Karkea tavoite on luoda referenssitoteutus IOT-mittausjärjestelmästä, joka avulla voidaan kerätä mittaustietoa kuvitteellisesta kaupunginosasta ja siirtää kerätyn tiedon tietokantaan. Kerättyä tietoa pyritään visualisoimaan ja esittämään tilannehuoneen muodossa. 
 
-Toteutettavan City IOT-mittauspalvelulla (Proof Of Concept) voidaan seurata yksittäisen kaupungin viemäriverkkoa, mutta tavoite on kyetä tarvittaessa skaalautua koko maata kattavavaan seurantaan.
+Toteutettavan IOTCity-palvelun avulla (Proof Of Concept) voidaan seurata yksittäisen kaupungin viemäriverkkoa, mutta tavoite on kyetä tarvittaessa skaalautua koko maata kattavavaan seurantaan.
 
 
 ### Tilaaja
