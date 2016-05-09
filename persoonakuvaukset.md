@@ -1,9 +1,4 @@
-## Persoona esimerkit:
-
-Osan profiilihahmoista määritteli [Juha Hautanen](https://www.linkedin.com/in/juhahautanen)
-Kiitoksia! 
-
-Näitä hahmo esimerkkejä voidaan käyttää palvelumäärittelyssä/suunnittelun tukena.
+## CITY IOT-sidosryhmä persoonat:
 
 
 
