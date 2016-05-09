@@ -171,7 +171,7 @@ Jamppa pysyy käyttämään iPadiä, joka on aina vuoteen vieressä
 
 ![](https://openclipart.org/image/300px/svg_to_png/161707/womanshappyface.png&disposition=attachment)
 
-### Persoona
+### Sijoittaja 
 
 Eliisa Awardson
 
