@@ -140,20 +140,21 @@ Millaisiin osa-alueiseiin voidaan ohjelmisto/palvelu voidaan jakaa.
 
 ![](https://www.lucidchart.com/publicSegments/view/14d00202-29fc-4dfd-ba12-bd6d2c95e37d/image.png)
 
-BigData-tietokannat
 
-
-* Tietokanta
-* Visualisointi
-* Luenta
-* SDN-luentaverkko
-* Mittalaite
-* Luentapalvelu
-* Asentaja-applikaatio
-* Valtuutuskanta
-* Ajoympäristö
-* Orkestrointi
-* IOT City-simulaattori
+| Komponentti | Mikä |
+|:--:|:--:|
+| BigData-tietokannat | CityIOT-palvelun tietovarasto |
+| Tietokanta | |
+| Visualisointi | |
+| Luenta | |
+| SDN-luentaverkko | |
+| Mittalaite | |
+| Luentapalvelu | |
+| Instapp | Asentajan-applikaatio |
+| Instapp-database | valtuutuskanta |
+| Ajoympäristö | | 
+| Orkestrointi | | 
+| IOT City-simulaattori |
 
 ![](https://www.lucidchart.com/publicSegments/view/f536f2d4-7456-4aa9-8660-6d43bee1d732/image.png)
 
