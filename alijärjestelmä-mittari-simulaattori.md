@@ -6,7 +6,9 @@
 ### Kuvaus
 
 MitSim-simulaattorin avulla luodaan luentajärjestelmälle liikennettä virtuaalisista mittaripaikoista. Tavoitteena on simuloida useampia mittaripisteitä luomalla erillisiä prosesseja, jotka ottavat yhteyttä KAA-luentajärjestelmään. 
-Toisena tavoitteena on yhdistää City Skylines-peli API ja MitSim-simulaattori. Tämän yhdistelmän avulla voidaan ajaa virtuaalista peliympäristöä, kerätä siitä mittaustietoa ja välittää tämä IOTCity-tietokantaan.
+Simulaattori suunniteltaessa on otettava huomioon mahdolliuus yhdistää City Skylines-pelin API ja MitSim-simulaattori. Tämän yhdistelmän avulla voidaan ajaa virtuaalista peliympäristöä, kerätä siitä mittaustietoa ja välittää tämä IOTCity-tietokantaan.
+
+Oleellista on, että jokainen mittapaikka käyttäytyy "lähes" samoin, kuin yksittäinen mittari
 
 Mittapaikkojen IP:n generointiin on ajateltu käytettävän Mininet ohjelmistoa.
 
@@ -37,7 +39,7 @@ Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 * Jokaisella simuloidulla mittapaikalla on itsenäinen IP-osoite
 * Yksittäiset mittapaikat voidaan asettaa tilaan, jolloin niiden luenta menee satunaisesti poikki 
 * Simulaattorin toimintaa säädetään komentorivi parameterein
-
+* Simulaattorissa ajettava prosessi, on oltava lähellä alkuperäistä rasberry-pi toteutusta
 
 
 ### Ominaisuuteen liittävät ei-toiminnalliset vaatimukset
