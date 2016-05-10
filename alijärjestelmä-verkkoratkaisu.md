@@ -8,9 +8,9 @@
 Tämä on kuvaus verkkoratkaisusta, joka on käytössä kesän aikana 2016. 
 Verkkotoimittaja on IOT City-palvelun kannalta toimittaja, joka tarjoaa pelkästään verkkoratkaisun.
 
-* [Verkko-operaattori](iot-city-verkko-operaattori)
-* [IOTCity-palvelun kehittaja](iot-city-palvelunkehittaja)
-* [IOTCity-datakeskus operaattori](iot-city-datakeskus)
+* [Verkko-operaattori](profiilikuvaukset)
+* [IOTCity-palvelun kehittaja](profiilikuvaukset)
+* [IOTCity-datakeskus operaattori](profiilikuvaukset)
 
 ### Käyttötapaukset (Use Cases)
 
@@ -31,6 +31,12 @@ Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 ![](https://github.com/JAMK-IT/iot-city/raw/master/CF2016-network.png)
 
 PDF: https://github.com/JAMK-IT/iot-city/raw/master/CF2016-network.pdf
+
+### Verkkoon tarvittavat aktiivilaitteet
+
+| Laite | Merkki | Sijainti | Tehtävä | 
+|:-:|:-:­|:-:|:-:|
+| -| - ­| - |-|
 
 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
