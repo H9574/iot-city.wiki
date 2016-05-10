@@ -108,13 +108,13 @@ Tunnistetut persoonat, joiden avulla palvelua kehitetään.
   * [Viranomainen 1](persoonakuvaukset) 
   * [Valvoja 1](persoonakuvaukset) 
   * [Aktivisti 1 ](persoonakuvaukset) 
-  * [ 
+  * [Testaaja 1](persoonakuvaukset)
 
 Muut  
   * [IOTCity-palvelun tarjoaja/kehittäjä](iot-city-palvelun-toimittaja)
   * [IOTCity-palvelun verkko-operaattori](verkkopalvelujen-operaattori)
   * [IOTCity-palvelun pilvi-infra toimittaja](pilvi-infran-toimittaja)
-  * [Mittalaite - HW ?]()
+  * [Mittalaite - HW ?](alijärjestelmä-mittalaite)
 
 ## Sidosryhmäkartta persoonan näkökulmasta (Stakeholder map)
 
