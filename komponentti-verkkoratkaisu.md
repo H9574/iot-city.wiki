@@ -5,7 +5,9 @@
 
 ### Kuvaus
 
-Sed non nisi id ligula interdum mattis. Fusce vel ullamcorper nunc. Nulla pharetra dui ut enim semper semper. Aenean ut leo tortor. Fusce felis nibh, malesuada vitae nibh at, rhoncus feugiat leo. Nam vehicula vitae ligula vitae condimentum. Ut maximus metus nec lorem ultrices elementum.
+Tämä on kuvaus verkkoratkaisusta, joka on käytössä kesän aikana. 
+Verkkotoimittaja on IOT City-palvelun kannalta toimittaja, joka tarjoaa pelkästään verkkoratkaisun.
+
 
 
 ### Käyttötapaukset (Use Cases)
@@ -36,7 +38,7 @@ PDF: https://github.com/JAMK-IT/iot-city/raw/master/CF2016-network.pdf
 
 ### Ominaisuuteen liittävät ei-toiminnalliset vaatimukset
 
-* Uuden tervehdysviestin generointi saa kestää < 0.5 s
+* 
 * 
 
 ### Ominaisuuteen liittyvät rajaukset
