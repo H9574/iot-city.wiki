@@ -2,6 +2,8 @@
 
 # IOTCity-palvelun kehittäjä
 
+![](https://openclipart.org/image/300px/svg_to_png/46141/Group-of-People-01.png&disposition=attachment)
+
 "Karamba Oy" nimetään tiimi
 
 IOTCity-palvelun kehittäjä on yritys, jonka missiona on luoda viemärien virtauksen seurantaan palvelu, joka valloittaa maailman!
@@ -10,11 +12,15 @@ Yritys ostaa muilta palvelutarjoajilta osakokonaisuuksia, kuten verkkoratkaisut 
 
 #Verkkopalveluoperaattori 
 
+![](https://openclipart.org/image/300px/svg_to_png/14751/cibo00-International-Network-2.png&disposition=attachment)
+
 "Carillo Oy" nimetään tiimi
 
 Verkko-operaattorilla tarkoitetaan IOTCity-palvelussa palvelun tarjoajaa, joka tuottaa verkkoratkaisut [IOTCity-palvelun kehittäjille](iot-city-palvelunkehittäjä)
 
 # Pilvi-infran toimittaja
+
+![](https://openclipart.org/image/300px/svg_to_png/185355/Happy-Cloud.png&disposition=attachment)
 
 "CloudBoys"-nimetään tiimi
 
