@@ -1,4 +1,4 @@
-# Komponentti CityIOT-mittarisimulaattori
+# Alijärjestelmä CityIOT-mittarisimulaattori
 
 * Ominaisuuden vastuuhenkilö: Marko Polo
 * Status (Ehdotus/Hyväksytty/Hylätty)
