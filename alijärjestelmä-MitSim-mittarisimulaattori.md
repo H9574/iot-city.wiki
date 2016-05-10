@@ -1,4 +1,4 @@
-# Alijärjestelmä CityIOT-mittarisimulaattori - MitSim
+# Alijärjestelmä MitSim-mittarisimulaattori
 
 * Ominaisuuden vastuuhenkilö: Marko Rintamäki
 * Status (Draft/Hyväksytty)
