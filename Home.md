@@ -108,11 +108,12 @@ Tunnistetut persoonat, joiden avulla palvelua kehitetään.
   * [Viranomainen 1](persoonakuvaukset) 
   * [Valvoja 1](persoonakuvaukset) 
   * [Aktivisti 1 ](persoonakuvaukset) 
-  * [Palvelun kehittäjät](persoonakuvaukset)
   * [ 
 
 Muut  
-
+  * [IOTCity-palvelun tarjoaja/kehittäjä](iot-city-palvelun-tarjoja)
+  * [IOTCity-palvelun verkko-operaattori](verkko-palvelu-operaattori)
+  * [IOTCity-palvelun IAAS Palvelutarjoaja](iaas-palvelu-tarjoja)
   * [Mittalaite - HW ?]()
 
 ## Sidosryhmäkartta persoonan näkökulmasta (Stakeholder map)
