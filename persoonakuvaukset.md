@@ -4,7 +4,7 @@
 
 ![](https://openclipart.org/image/300px/svg_to_png/46141/Group-of-People-01.png&disposition=attachment)
 
-"Karamba Oy" nimetään tiimi
+Placeholder "Karamba Oy"
 
 IOTCity-palvelun kehittäjä on yritys, jonka missiona on luoda viemärien virtauksen seurantaan palvelu, joka valloittaa maailman!
 
@@ -14,7 +14,7 @@ Yritys ostaa muilta palvelutarjoajilta osakokonaisuuksia, kuten verkkoratkaisut 
 
 ![](https://openclipart.org/image/300px/svg_to_png/14751/cibo00-International-Network-2.png&disposition=attachment)
 
-"Carillo Oy" nimetään tiimi
+Placeholder "Carillo Oy" nimetään tiimi myöhemmin
 
 Verkko-operaattorilla tarkoitetaan IOTCity-palvelussa palvelun tarjoajaa, joka tuottaa verkkoratkaisut [IOTCity-palvelun kehittäjille](iot-city-palvelunkehittäjä)
 
@@ -22,7 +22,7 @@ Verkko-operaattorilla tarkoitetaan IOTCity-palvelussa palvelun tarjoajaa, joka t
 
 ![](https://openclipart.org/image/300px/svg_to_png/185355/Happy-Cloud.png&disposition=attachment)
 
-"CloudBoys"-nimetään tiimi
+Placeholder "CloudBoys"-nimetään tiimi myöhemmin
 
 Pilvi infralla tarkoitetaan IOTCity-palvelussa ajoympäristöä, jossa palvelun eri komponentit toimivat.
 Palvelun on ostettu omalta toimijaltaan, joka on fyysisesti luokassa D421
