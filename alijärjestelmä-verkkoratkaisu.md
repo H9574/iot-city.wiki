@@ -1,4 +1,4 @@
-# Ominaisuus XXXXXXX
+# Alijärjestelmä (Sub System) - Verkkoratkaisut
 
 * Ominaisuuden vastuuhenkilö: Jarmo Viinikanoja
 * Status (Ehdotus/Hyväksytty/Hylätty)
