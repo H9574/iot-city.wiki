@@ -141,30 +141,23 @@ Käydään läpi asiakaspolku, jossa käytetään nimettyjä sidosryhmien edusta
 
 ## Palvelun osa-aluejako (Service Domain areas)
 
-![](https://www.lucidchart.com/publicSegments/view/c219ba2a-5c61-406d-881c-44ed55a01878/image.png)
-
 IOTCity-palvelu perustuu itse palveluun ja sen alijärjestelmiin (Sub System).
-Alijärjestelmät ovat seuraavat:
+Alijärjestelmät ovat (19.5.2016 )seuraavat:
 
-* verkkoratkaisut 
-* pilvi-infra
-* mittalaite
+* verkkoratkaisut (Tuottaa SDN-pohjaisen luentaverkon ja muun projektityöskentelyn)
+* pilvi-infra (Tuottaa laskenta/koneresurssit palvelun pyörittämiseen)
+* IOTCity palvelu 
 
 Palvelun tuottamiseen tarvittavat "järjestelmätoimittajat" ovat sijoitettuna loogisesti seuraaviin tilohin:
 
 ![](https://www.lucidchart.com/publicSegments/view/c219ba2a-5c61-406d-881c-44ed55a01878/image.png)
 
-Millaisiin osa-alueiseiin voidaan ohjelmisto/palvelu voidaan jakaa.
-
-
-![](https://www.lucidchart.com/publicSegments/view/14d00202-29fc-4dfd-ba12-bd6d2c95e37d/image.png)
-
+## IOTCity-palvelun osa-alueet
 
 | Komponentti | Mikä |
 |:--:|:--:|
 | BigData-tietokannat | CityIOT-palvelun tietovarasto |
-| Tietokanta | |
-| Visualisointi | |
+| Visualisointi |  |
 | Luenta | |
 | SDN-luentaverkko | |
 | Mittalaite | |
@@ -280,9 +273,12 @@ Millaisiin osa-alueiseiin voidaan ohjelmisto/palvelu voidaan jakaa.
 
   * Miten taulukoita luetaan: P1 = Erittäin tärkeä, P3 = Oleellinen, P5 = Triviaali
 
-## Yleiset vaatimukset (Functional Requirements)
+## Yleiset vaatimukset 
 
-  * Tässä osiossa voidaan nostaa esiin huomioitavia tärkeitä vaatimuksia, jotka on hyvä pitää mielessä!
+
+### Toiminnalliset vaatimukset - functional requirements
+
+* Tässä osiossa voidaan nostaa esiin huomioitavia tärkeitä vaatimuksia, jotka on hyvä pitää mielessä!
 
 | Vaatimus ID | Kuvaus | Tyyppi | Osa-alue | Vastuullinen | Prioriteetti | 
 |:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
@@ -290,51 +286,27 @@ Millaisiin osa-alueiseiin voidaan ohjelmisto/palvelu voidaan jakaa.
 |YVA0002| Palvelun täytyy toimia Windows Phonessa | totetutus |  "ASAP"-tuotantotiimi | P2 |
 |YVA0003| Palvelun täytyy toimia Windows 95:ssa, koska johtajalla on moinen koneessaan! | totetuts |  "ASAP"-tuotantotiimi | P5 |
 
-## Tunnistetut toiminnnalliset vaatimukset (Functional Requirements)
+### Ei-toiminnalliset / laadulliset vaatimukset
 
 | Vaatimus ID | Kuvaus | Tyyppi | Osa-alue | Vastuullinen | Prioriteetti | 
 |:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
-|VAT0001|  | Toiminnnallinen | "ASAP"-tuotantotiimi | P1 |
-|VAT0002| Käyttäjä voi tarvittaessa vaihtaa salasanansa | Toiminnnallinen |  "ASAP"-tuotantotiimi | P5 |
-|VAT0003| Salasanan vaihdon jälkeen ei käyttäjän tarvitse kirjautua uudestaan | Toiminnnallinen |  "ASAP"-tuotantotiimi | P3 |
-
-  * Miten taulukoita luetaan: P1 = Erittäin tärkeä, P3 = Oleellinen, P5 = Triviaali
-
-
-## Tunnistetut laadulliset /ei-toiminnalliset vaatimukset (Non-Functional Requirements)
-
-  * [Esimerkkejä tietoturvavaatimuksista](https://confluence.csc.fi/display/oppija/10.+Tietoturvavaatimukset)
-
-| Vaatimus ID | Kuvaus | Tyyppi | Osa-alue | Vastuullinen | Prioriteetti | 
-|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
-|VAL0201| Palvelun pitää skaalatua hetkellisesti 1000 käyttäjälle | Skaalautuvuus | "ASAP"-tuotantotiimi | P1 |
+|VAL0201| Palvelun pitää skaalatua tarvittaessa tuhanteen mittapaikalle | Skaalautuvuus | - | P1 |
 |VAL0202| Palvelun saatavuus on oltava 99.1 % | Stabiilisuus |  "ASAP"-tuotantotiimi | P5 |
 |VAL0203| Käyttäjän tiedot on salattavat | Tietoturva |  "ASAP"-tuotantotiimi | P3 |
 
-  * Miten taulukoita luetaan: P1 = Erittäin tärkeä, P3 = Oleellinen, P5 = Triviaali
 
-### Käytettävyys
-
-  * Mitä on otettava huomioon ?
-  * Asiakkaan toiveet ?
-  * Teknologiset osa-alueet/asiat, jotka vaikuttavat käytettävyyteen?
-
-# Käyttöliittymä prototyyppi
+* Miten taulukoita luetaan: P1 = Erittäin tärkeä, P3 = Oleellinen, P5 = Triviaali
 
 
-### Prototyypin esittely
+## IOTCity-järjestelmän karkea arkkitehtuuri:
 
-   * Linkit prototyyppi ympäristöön
-   * Tarvittavat tiedot prototyypin tarkasteluun
+![](https://www.lucidchart.com/publicSegments/view/14d00202-29fc-4dfd-ba12-bd6d2c95e37d/image.png)
 
-
-## Palvelun/ohjelmiston arkkitehtuuri
 
   * Tämä osio voidaan sisällyttää osaksi teknistä suunnittelua. 
   * Vaatimusmäärittelyssä voi kuitenkin olla  hyvä tarvittaessa kuvata yleistä totetutusta ja siihen liittyviä ongelmakohtia
   
 
-![](https://camo.githubusercontent.com/5c169deb4debb278bb6219208f577843075ddab3/68747470733a2f2f7777772e64726f70626f782e636f6d2f732f6179707170797376726831316133312f636f6e747269626f6172642d6172636869746563747572652e706e673f646c3d31)
 
    * [Esimerkki elävästä elämästä](https://confluence.csc.fi/display/OPHPALV/Koodistopalvelun+tekninen+dokumentaatio)
 
