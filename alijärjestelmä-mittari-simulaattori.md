@@ -42,12 +42,12 @@ Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 
 ### Ominaisuuteen liittävät ei-toiminnalliset vaatimukset
 
-* Testaaja pystyy simuloimaan MitSimin avulla yli 20 mittapaikaa
+* Testaajana pystyn simuloimaan MitSimin avulla yli 20 mittapaikaa
 
 ### Ominaisuuteen liittyvät rajaukset
 
-* Tervehdysviestin muodon on noudatettava standardia ZZZ123.1
-
+* MitSim-työkalun on toimittava myös ilman City Skylines peliä (rajoitetusti)
+* MitSim-simulaattorin on oltava ajettavissa Linux, Mac ja Windows ympäristöissä
 
 ### Testauksessa huomioitavaa:
 
@@ -59,10 +59,4 @@ Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 
 | Status | |
 |:----:|:----:|
-| Hyväksytty/ Hylätty | - |
-
-
-
-
-Status API Training Shop Blog About
-© 2016 GitHub, Inc. Terms Privacy Security Contact Help
+| Hyväksytty | 10.5.2016 |
