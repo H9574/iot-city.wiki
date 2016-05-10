@@ -6,6 +6,8 @@
 
 Placeholder "Karamba Oy"
 
+
+
 IOTCity-palvelun kehittäjä on yritys, jonka missiona on luoda viemärien virtauksen seurantaan palvelu, joka valloittaa maailman!
 
 Yritys ostaa muilta palvelutarjoajilta osakokonaisuuksia, kuten verkkoratkaisut ja IAAS-pilvipalvelut.
@@ -27,8 +29,23 @@ Placeholder "CloudBoys"-nimetään tiimi myöhemmin
 Pilvi infralla tarkoitetaan IOTCity-palvelussa ajoympäristöä, jossa palvelun eri komponentit toimivat.
 Palvelun on ostettu omalta toimijaltaan, joka on fyysisesti luokassa D421
 
+# Testaaja 1
 
+![]()
 
+## Persoona
+
+  * Mauri Murmeli
+  * Mauri on 29-vuotias ohjelmistotestaaja. Hän toimii IOTCity-palvelu testauksessa eri tehtävissä.
+
+### Ryhmä/segmentti:
+
+  * Arvo: Kyllä sieltä reikä löytyy, kun vähän runnotaan....
+   
+
+### Välineet ja vehkeet:
+
+Kysy vain!
 
 # Viranomainen 1
 
