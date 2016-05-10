@@ -22,7 +22,7 @@ Sisällysluettelo
 
 Tämän vaatimusmäärittelydokumentti sisältää tarvittavia tietoja IOT-haasteen toteuttamiseen.    
 IOT-haaste (IOT-City on JAMKin Challenge Factory 2016-tiimille annettu tehtävä, joka ratkaistaan kesän aikana.
-Voit lukea lisää Challenge Factorystä [täältä](jamk-it.github.io/challenge_factory).
+Voit lukea lisää Challenge Factorystä [täältä](https://github.com/JAMK-IT/challenge_factory_2016/wiki).
 
 Tavoitteena em. tehtävän annolla on kerätä yhteen aiheesta kiinnostuneet yhteisöt ja opiskelijat. Yhdessä rakentaen ja ongelmia ratkoen opimme mitä kuuluu IOT-palvelujen maailmaan. 
 
