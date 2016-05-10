@@ -24,7 +24,7 @@ Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 
 ### Käyttöliittymänäkymä/mock
 
-![](https://openclipart.org/image/300px/svg_to_png/178764/1370010418.png&disposition=attachment)
+![](https://camo.githubusercontent.com/c609ea5e1dbb896f54940e829caef701308ce99d/68747470733a2f2f7777772e6c7563696463686172742e636f6d2f7075626c69635365676d656e74732f766965772f66353336663264342d373435362d346161392d383636302d3664343362656531643733322f696d6167652e706e67)
 
 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
