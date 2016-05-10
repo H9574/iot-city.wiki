@@ -111,9 +111,9 @@ Tunnistetut persoonat, joiden avulla palvelua kehitetään.
   * [ 
 
 Muut  
-  * [IOTCity-palvelun tarjoaja/kehittäjä](iot-city-palvelun-tarjoja)
-  * [IOTCity-palvelun verkko-operaattori](verkko-palvelu-operaattori)
-  * [IOTCity-palvelun IAAS Palvelutarjoaja](iaas-palvelu-tarjoja)
+  * [IOTCity-palvelun tarjoaja/kehittäjä](iot-city-palvelun-toimittaja)
+  * [IOTCity-palvelun verkko-operaattori](verkkopalvelujen-operaattori)
+  * [IOTCity-palvelun pilvi-infra toimittaja](pilvi-infran-toimittaja)
   * [Mittalaite - HW ?]()
 
 ## Sidosryhmäkartta persoonan näkökulmasta (Stakeholder map)
