@@ -2,12 +2,21 @@
 
 # IOTCity-palvelun kehittäjä
 
+"Karamba Oy" nimetään tiimi
+
 IOTCity-palvelun kehittäjä on yritys, jonka missiona on luoda viemärien virtauksen seurantaan palvelu, joka valloittaa maailman!
 
 Yritys ostaa muilta palvelutarjoajilta osakokonaisuuksia, kuten verkkoratkaisut ja IAAS-pilvipalvelut.
 
+#Verkkopalveluoperaattori 
+
+"Carillo Oy" nimetään tiimi
+
+Verkko-operaattorilla tarkoitetaan IOTCity-palvelussa palvelun tarjoajaa, joka tuottaa verkkoratkaisut [IOTCity-palvelun kehittäjille](iot-city-palvelunkehittäjä)
 
 # Pilvi-infran toimittaja
+
+"CloudBoys"-nimetään tiimi
 
 Pilvi infralla tarkoitetaan IOTCity-palvelussa ajoympäristöä, jossa palvelun eri komponentit toimivat.
 Palvelun on ostettu omalta toimijaltaan, joka on fyysisesti luokassa D421
