@@ -22,7 +22,7 @@ Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 * _Ylläpitäjänä haluan, että tervehdysviesti on vaihdettavissa, koska se virkistää työntekoa!_
 #3
 
-### Käyttöliittymänäkymä/mock
+### Verkkokuvaus
 
 ![](https://github.com/JAMK-IT/iot-city/raw/master/CF2016-network.png)
 
