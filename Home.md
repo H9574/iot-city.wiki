@@ -120,6 +120,8 @@ Muut
 
 ![](https://www.lucidchart.com/publicSegments/view/07c5df59-2837-4014-b5f4-ffa5642505fb/image.png)
 
+
+
 ## Yleinen palvelun asiakaspolku (General Customer Journey)
 
 Asentaja1 asentaa putkistoon mittauspisteen, joka kerää seuraavia parametrejä:
@@ -139,9 +141,18 @@ Käydään läpi asiakaspolku, jossa käytetään nimettyjä sidosryhmien edusta
 
 ## Palvelun osa-aluejako (Service Domain areas)
 
-![](https://github.com/narsuman/iot_requirement_specification/raw/master/Challenge%20Factory%202016.png)
+![](https://www.lucidchart.com/publicSegments/view/c219ba2a-5c61-406d-881c-44ed55a01878/image.png)
 
+IOTCity-palvelu perustuu itse palveluun ja sen alijärjestelmiin (Sub System).
+Alijärjestelmät ovat seuraavat:
 
+* verkkoratkaisut 
+* pilvi-infra
+* mittalaite
+
+Palvelun tuottamiseen tarvittavat "järjestelmätoimittajat" ovat sijoitettuna loogisesti seuraaviin tilohin:
+
+![](https://www.lucidchart.com/publicSegments/view/c219ba2a-5c61-406d-881c-44ed55a01878/image.png)
 
 Millaisiin osa-alueiseiin voidaan ohjelmisto/palvelu voidaan jakaa.
 
