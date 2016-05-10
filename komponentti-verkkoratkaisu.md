@@ -1,14 +1,16 @@
 # Ominaisuus XXXXXXX
 
-* Ominaisuuden vastuuhenkilö: Marko Polo
+* Ominaisuuden vastuuhenkilö: Jarmo Viinikanoja
 * Status (Ehdotus/Hyväksytty/Hylätty)
 
 ### Kuvaus
 
-Tämä on kuvaus verkkoratkaisusta, joka on käytössä kesän aikana. 
+Tämä on kuvaus verkkoratkaisusta, joka on käytössä kesän aikana 2016. 
 Verkkotoimittaja on IOT City-palvelun kannalta toimittaja, joka tarjoaa pelkästään verkkoratkaisun.
 
-
+* [Verkko-operaattori](iot-city-verkko-operaattori)
+* [IOTCity-palvelun kehittaja](iot-city-palvelunkehittaja)
+* [IOTCity-datakeskus operaattori](iot-city-datakeskus)
 
 ### Käyttötapaukset (Use Cases)
 
