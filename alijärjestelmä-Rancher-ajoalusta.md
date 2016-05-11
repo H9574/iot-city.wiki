@@ -1,11 +1,14 @@
-# Alijärjestelmä Rancher
+# Alijärjestelmä Rancher-konttiajoalusta
 
 * Ominaisuuden vastuuhenkilö: Marko Polo
 * Status (Ehdotus/Hyväksytty/Hylätty)
 
 ### Kuvaus
 
-Sed non nisi id ligula interdum mattis. Fusce vel ullamcorper nunc. Nulla pharetra dui ut enim semper semper. Aenean ut leo tortor. Fusce felis nibh, malesuada vitae nibh at, rhoncus feugiat leo. Nam vehicula vitae ligula vitae condimentum. Ut maximus metus nec lorem ultrices elementum.
+IOTCity-palvelua on tarkoitus pyörittää Rancher-karjatilan avulla
+
+http://rancher.com/
+
 
 
 ### Käyttötapaukset (Use Cases)
