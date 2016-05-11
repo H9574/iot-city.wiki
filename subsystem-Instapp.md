@@ -1,14 +1,13 @@
-# Ominaisuus XXXXXXX
+# INSTAPP-applikaatio
 
-* Ominaisuuden vastuuhenkilö: Marko Polo
-* Status (Ehdotus/Hyväksytty/Hylätty)
+* Ominaisuuden vastuuhenkilö: Marko Rintamäki
+* Status Hyväksytty
 
 ### Kuvaus
 
-![](https://openclipart.org/image/300px/svg_to_png/233833/1449718360.png&disposition=attachment)
 
-Sed non nisi id ligula interdum mattis. Fusce vel ullamcorper nunc. Nulla pharetra dui ut enim semper semper. Aenean ut leo tortor. Fusce felis nibh, malesuada vitae nibh at, rhoncus feugiat leo. Nam vehicula vitae ligula vitae condimentum. Ut maximus metus nec lorem ultrices elementum.
 
+Inistapp-aplikaatiolla [asentaja 2](profiilikuvaukset) ilmoittaa IOTCity-palvelulle, että mittari on asennettu ja on valimiina luettavaksi
 
 ### Käyttötapaukset (Use Cases)
 
@@ -20,24 +19,27 @@ Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 
 ### Alustavat käyttäjätarinat (User Storys)
 
-* _Käyttäjänä haluan, että lorem ipsum on näkyvillä koko käytön ajan, koska se tuo minulle turvallisen olon_
-* _Ylläpitäjänä haluan, että tervehdysviesti on vaihdettavissa, koska se virkistää työntekoa!_
-#3
+* Asentajana haluan, että voin aktivoida mittarin puhelin aplikaatiolla
+* Asentajana haluan, että näen asennettavat mittarit luettelona puhelimen ruudulla
+* Asentajana haluan valita mittarin luettelosta ja tämän jälkeen aktivoida se nopeasti
+* Asentajana haluan, että voi tarvittaessa deaktivoida mittauspaikan
+* Asentajan haluan, että voin korvata mittarin mittapaikalla
 
 ### Käyttöliittymänäkymä/mock
 
-![](https://openclipart.org/image/300px/svg_to_png/178764/1370010418.png&disposition=attachment)
+![](https://openclipart.org/image/300px/svg_to_png/233833/1449718360.png&disposition=attachment)
 
 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
 
-* Käyttäjä näkee jatkuvasti ruudulla "Lorem Ipsum"-viestin
-* Tervehdysviesti on pääkäyttäjän muokattavissa
+* Mittarilla on kiinteä MAC
+* Asentajalla on henkilökohtainen tunnus, jonka perusteella asennes voidaan hyväksyä
+* Asennus 
 
 ### Ominaisuuteen liittävät ei-toiminnalliset vaatimukset
 
-* Uuden tervehdysviestin generointi saa kestää < 0.5 s
-* 
+* Uuden mittauspisteen aktivointi saa kestää < 1 min
+* Mittauspisteen purku saa kestää max 1 min
 
 ### Ominaisuuteen liittyvät rajaukset
 
