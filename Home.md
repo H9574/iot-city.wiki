@@ -223,26 +223,13 @@ Palvelun tuottamiseen tarvittavat "järjestelmätoimittajat" ovat sijoitettuna l
   * Testauksessa huomioitavaa
 
 ### Ominaisuus 3
-
-  * Kuvaus
-  * Ominaisuuteen liittyvät vaatimukset ?
-  * UI-Näkymä ?
-  * Prototyyppi näkymä?
-  * Testauksessa huomioitavaa
-
 ### Ominaisuus 4
-
-  * Kuvaus
-  * Ominaisuuteen liittyvät vaatimukset ?
-  * UI-Näkymä ?
-  * Prototyyppi näkymä?
-  * Testauksessa huomioitavaa
 
 ## Käyttötapaukset
 
 ### Tärkeimmät käyttötapaukset kuvana
 
-![](https://www.lucidchart.com/publicSegments/view/6994e113-aa9d-4eeb-ab5d-edc605b604ef/image.png)
+![](https://www.lucidchart.com/publicSegments/view/36a7d32e-0bdc-4b1c-92d1-ae74466a9064/image.png)
 
 ### Käyttötapaus 1
 
