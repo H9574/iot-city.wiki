@@ -300,7 +300,7 @@ Palvelun tuottamiseen tarvittavat "järjestelmätoimittajat" ovat sijoitettuna l
 
 ## IOTCity-järjestelmän karkea arkkitehtuuri:
 
-![](https://www.lucidchart.com/publicSegments/view/14d00202-29fc-4dfd-ba12-bd6d2c95e37d/image.png)
+![](https://www.lucidchart.com/publicSegments/view/5b1efd00-84c3-4f33-8136-f0fd0be19dcd/image.png)
 
 
   * Tämä osio voidaan sisällyttää osaksi teknistä suunnittelua. 
