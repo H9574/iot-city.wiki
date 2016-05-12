@@ -173,7 +173,6 @@ Palvelun tuottamiseen tarvittavat "järjestelmätoimittajat" ovat sijoitettuna l
 ## Tärkeimmät asiakaspolut (Customer Journey Maps) valituiden asiakasprofiilien näkökulmasta
 
 * Tarkennetaan kuvausta tehtävän mukaisesti ?
-
 * Mittarin asentaminen
 * Mittariluennan valtuuttaminen
 * Mittaustiedon kerääminen
@@ -200,28 +199,15 @@ Palvelun tuottamiseen tarvittavat "järjestelmätoimittajat" ovat sijoitettuna l
 * Blue Print-kuva ?
 
 
-## Tärkeimmät piirteet/ominaisuudet (Features)
+## Tärkeimmät osa-järjestelmät/komponentit/ominaisuudet (SubSystems/Components/Features)
 
-
-* Mittariohjelmisto
 * Mittausohjelmiston jakelupalvelu
 * Luentajärjestelmä
 * SDN-verkko
 * Mittalaitteen hyväksyntä luentaan
 
-
-* [Tsekkaa MVP - Minimum Viable Product Features](https://en.wikipedia.org/wiki/Minimum_viable_product)
-
-
-### Ominaisuus 2
-
-  * [Linkki ominaisuuskuvaukseen](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/ominaisuuskuvaus.md)
-
-  * Kuvaus
-  * Ominaisuuteen liittyvät vaatimukset ?
-  * UI-Näkymä ?
-  * Testauksessa huomioitavaa
-
+### Ominaisuus 1 - 
+### Ominaisuus 2 - mittarointi ohjelmisto (KakkeMeter)
 ### Ominaisuus 3
 ### Ominaisuus 4
 
