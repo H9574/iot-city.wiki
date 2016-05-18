@@ -1,44 +1,39 @@
-# Dokumentista
-## IOT CITY-palvelun vaatimusmäärittely
+# About the document
+This document is a "living"-document, which is updated regularly. The structure can, and will be edited! The goal is to create a document which merges service design and software design together seamlessly.
 
-Dokumentin versionumero 0.1
+## IOT CITY Service requirement specification
+Document version number 0.2 18.5.2016
 
-### Materiaalin luokittelu
+### Material classification
 
-Julkinen
+Public
 
-### Oikeudet
+### Permission
 
-* Avoin (Idea: Marko "NarsuMan" Rintamäki 2016)
+* Public (Idea: Marko "NarsuMan" Rintamäki 2016)
 
-## Sisältö
+## Table of Contents
 
-Sisällysluettelo 
+## Introduction
 
-* Johdatus
+This document contains all required info for the execution of the IoT Challenge.
+IoT Challenge is given to the Challenge Factory 2016 team and is carried out in summer 2016.
+You can read more about Challenge Factory [here](https://github.com/JAMK-IT/challenge_factory_2016/wiki).
 
+Goal of this Challenge is to gather interested students and organizations together. By solving problems and building systems we get to know what is happening in the wolrd of IoT services.
 
-## Johdatus
+###Short product description and customer profile
 
-Tämän vaatimusmäärittelydokumentti sisältää tarvittavia tietoja IOT-haasteen toteuttamiseen.    
-IOT-haaste (IOT-City on JAMKin Challenge Factory 2016-tiimille annettu tehtävä, joka ratkaistaan kesän aikana.
-Voit lukea lisää Challenge Factorystä [täältä](https://github.com/JAMK-IT/challenge_factory_2016/wiki).
+In short IOTCity service is reference implementation of the system, which is used to collect measurement data from fictional town district. Goal is to collect measurement data from sewer pipes.
 
-Tavoitteena em. tehtävän annolla on kerätä yhteen aiheesta kiinnostuneet yhteisöt ja opiskelijat. Yhdessä rakentaen ja ongelmia ratkoen opimme mitä kuuluu IOT-palvelujen maailmaan. 
+Example metrizable parameters include, flow rate, waterlevel and different alarm tiers. The industry of the service is chosen arbitrarily by orderer of the project but the project still answers to real world problems.
+The goal of the assignment is to introduce students to the problems of the IOT in as many fields as possible. 
 
-### Lyhyt tuote/palvelukuvaus/asiakastarina
+Implementation of the service is based on compatibility of few already existing software.
 
-IOTCity-palvelu on lyhyesti referenssitoteutus järjestelmästä, jonka avulla voidaan kerätä erilaista mittaustietoa kuvitteellisen kaupungin alueelta. Lähtökohtaisesti on tavoite kerätä mittaustietoa liittyen viemärijärjestelmään.
+Coarse goal is to create reference implementation of the IOT measurement system, which allows gathering of the measurement data from fictional town district and saving it to the database. Intend is to visualize collected data and present it to be used in a control room like enviroment.
 
-Esimerkkeinä mitattavista parametereistä ovat virtausmäärä, vedenkorkeus ja eri hälytystasot. Palvelun toimiala on valittu mielivaltaisesti tilaajan omassa päässä, mutta pitäen mielessä todelliset ongelmat. Tehtäväannon on tarkoitus johdattaa opiskelijat tutustumaan IOT-ongelmakenttään kokonaisuutena, eikä pelkästään yksittäiseen osa-alueeseen. 
-
-
-Palvelun toteuttaminen perustuu muutamien jo olemassa olevien ohjelmistojen yhteensovittamiseen. 
-
-
-Karkea tavoite on luoda referenssitoteutus IOT-mittausjärjestelmästä, joka avulla voidaan kerätä mittaustietoa kuvitteellisesta kaupunginosasta ja siirtää kerätyn tiedon tietokantaan. Kerättyä tietoa pyritään visualisoimaan ja esittämään tilannehuoneen muodossa. 
-
-Toteutettavan IOTCity-palvelun avulla (Proof Of Concept) voidaan seurata yksittäisen kaupungin viemäriverkkoa, mutta tavoite on kyetä tarvittaessa skaalautua koko maata kattavavaan seurantaan.
+IOTCity service is proof of concept for a system that is capable of monitoring sewer network but the goal is to make system so scalable, that it can be used to monitor sewer system of a country.
 
 
 ### Tilaaja
