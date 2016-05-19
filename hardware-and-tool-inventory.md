@@ -1,5 +1,11 @@
 ### This is a list of all hardware
 
+#Laptops
+
+
+#SD-card reader
+
+|Who |Where |Period |
 
 
 #Rasbian Boards 
