@@ -1,5 +1,11 @@
 ### This is a list of all hardware
 
 
-| Who | What | Period |
-.....
+
+#Rasbian Boards 
+
+Jos otatte Raspbianin pussin, lukekaa sen numero ja kirjatkaa tänne, kuittaus tehdään päivämääränä, kun palautitte sen takaisin laatikkoon:
+
+| pussin nro | nimi | milloin | kuittaus pvm |
+| :-: | :-: | :-: | :-: |
+| 21 | Martikainen| 18.5 |  |
