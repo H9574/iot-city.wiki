@@ -26,7 +26,7 @@ Goal of this Challenge is to gather interested students and organizations togeth
 
 In short IOTCity service is reference implementation of the system, which is used to collect measurement data from fictional town district. Goal is to collect measurement data from sewer pipes.
 
-Example metrizable parameters include, flow rate, waterlevel and different alarm tiers. The industry of the service is chosen arbitrarily by orderer of the project but the project still answers to real world problems.
+Example metrizable parameters include flow rate, waterlevel and different alarm tiers. The industry of the service is chosen arbitrarily by buyer of the project but the project still answers to real world problems.
 The goal of the assignment is to introduce students to the problems of the IOT in as many fields as possible. 
 
 Implementation of the service is based on compatibility of few already existing software.
@@ -36,17 +36,17 @@ Coarse goal is to create reference implementation of the IOT measurement system,
 IOTCity service is proof of concept for a system that is capable of monitoring sewer network but the goal is to make system so scalable, that it can be used to monitor sewer system of a country.
 
 
-### Tilaaja
 
-Tilaajana ko. referenssi palvelulle toimivat N4S- ja Cyber Trust-tutkimusohjelmien yhteistyön innoittamana 
-JAMKilla Marko "NarsuMan" Rintamäki 
+### Buyer
 
-  * Kuka on tilaaja, yhteistiedot ?
-  
-  
-  * Jos tiedot on projektisuunnitelmassa, niin linkit tänne!
+Buyer to this reference service is Marko "NarsuMan" Rintamäki from JAMK in partership with N4S and Cyber Trust research programs.
 
-### Toimittaja
+Contact information (or link to project plan)
+Marko.Rintamaki@jamk.fi
+Piippukatu 2, 40100 Jyväskylä Room D555
+(ask if Narsu wants his phonenumber here)
+
+### Vendor
 
 JAMK Challenge Factory 2016
 Piippukatu 2, 40100 Jyväskylä
@@ -54,87 +54,95 @@ Piippukatu 2, 40100 Jyväskylä
   * Kuka on toimittaja, yhteistiedot ?
   * Jos tiedot on projektisuunnitelmassa, niin linkit tänne!
 
-### Aikataulu
+### Timetable
 
-Aikataulu on suuntaa antava ja tulee muuttumaan ajan kuluesa
+Timetable is directional and will be changed over time.
 
-  * Mitä alustavasti tullaan tekemään ja milloin ?
+
+  * Initial timetable for what will be done and when
  
 
 
 
-| Etappi | Alkaa | Loppuu | | | 
+| Sprint | Start | End | | | 
 |:-----:|:-----:|:-----:|:-----:|:-----:|
-| Challenge Factory ylösajo | 16.5.2016 | 17.5.2016 |  | P1 |
-| Perehtyminen ongelmaan ja sidosryhmätapaaminen | 18.5.2016 | |  | P1 |
-| Osa-alueisiin perehtyminen | 23.5.2016 |  |  | P1 |
-| Demot  | x.6.2016 |  | P1 |
-| Lopetus  | 29.7.2016 |  | P1 |
+| Challenge Factory starting point | 16.5.2016 | 17.5.2016 |  | P1 |
+| Orientation to the assignment and meeting with stakeholders | 18.5.2016 | |  | P1 |
+| Orientation to sectors | 23.5.2016 |  |  | P1 |
+| Demos  | x.6.2016 |  | P1 |
+| Finish  | 29.7.2016 |  | P1 |
 
 
-## Palvelun/ohjelmiston tunnistetut sidosryhmät ja asiakkaat (Stakeholders and customers) 
+## Identified stakeholders and customers to the service/software
 
 
 
-### Sidosryhmät (Stakeholders)
+### Stakeholders
 
 Tässä kappaleessa kuvataan kuka on kiinnostunut CityIOT-palvelusta tai haluaa olla vaikuttamassa sen kehittämiseen?
 
 
 
-### Tunnistetut sidosryhmät
+### Identified stakeholders
 
-* JAMK ohjelmisto-, verkko-, media- ja kybertekniikan osastot 
+* JAMK software-, network-, media- ja cybertechnology sectors 
 * Digia 
-* Digile N4S-tutkimusohjelma
-* Digile Cyber Trust-tutkimusohjelma
+* Digile N4S research program
+* Digile Cyber Trust research program
 * Tekes
-* Challenge Factory 2016-ryhmä 
-* Muut alan yritykset
+* Challenge Factory 2016-group 
+* Other companies from this field
 
-### Palveluun liittyvät toimijat/persoonat (Personanas)
+### Personas related to service
 
-Tunnistetut persoonat, joiden avulla palvelua kehitetään.  
+Identified personas, which are created to help develop service 
 
-  * [Asukas 1](persoonakuvaukset) 
-  * [Asentaja 1](persoonakuvaukset) 
-  * [Asentaja 2](persoonakuvaukset) 
-  * [Ympäristötarkastaja](persoonakuvaukset) 
-  * [Viranomainen 1](persoonakuvaukset) 
-  * [Valvoja 1](persoonakuvaukset) 
-  * [Aktivisti 1 ](persoonakuvaukset) 
-  * [Testaaja 1](persoonakuvaukset)
+  * [Resident 1](persoonakuvaukset) 
+  * [Technician 1](persoonakuvaukset) 
+  * [Technician 2](persoonakuvaukset) 
+  * [Enviroment inspector](persoonakuvaukset) 
+  * [Official 1](persoonakuvaukset) 
+  * [Supervisor 1](persoonakuvaukset) 
+  * [Activist 1 ](persoonakuvaukset) 
+  * [Tester 1](persoonakuvaukset)
 
 Muut  
-  * [IOTCity-palvelun tarjoaja/kehittäjä](iot-city-palvelun-toimittaja)
-  * [IOTCity-palvelun verkko-operaattori](verkkopalvelujen-operaattori)
-  * [IOTCity-palvelun pilvi-infra toimittaja](pilvi-infran-toimittaja)
-  * [Mittalaite - HW ?](alijärjestelmä-mittalaite)
+  * [IOTCity service provider/developer](iot-city-palvelun-toimittaja)
+  * [IOTCity service network operator](verkkopalvelujen-operaattori)
+  * [IOTCity-service cloud infrastructure vendoe](pilvi-infran-toimittaja)
+  * [Measuring device - HW ?](alijärjestelmä-mittalaite)
 
-## Sidosryhmäkartta persoonan näkökulmasta (Stakeholder map)
+## Stakeholders map from the personas viewpoints
 
 ![](https://www.lucidchart.com/publicSegments/view/07c5df59-2837-4014-b5f4-ffa5642505fb/image.png)
 
 
 
-## Yleinen palvelun asiakaspolku (General Customer Journey)
+## General Customer Journey
 
-Asentaja1 asentaa putkistoon mittauspisteen, joka kerää seuraavia parametrejä:
+Technician 1 installs measuring device to sewer pipe. It collects following parameters:
 
-* Virtausnopeus litraa/h
-* Vedenkorkeus (0-100%)
-* Viemäriputken halkaisija (5-150cm)
-* Sijainti
+* Flow rate liter/hour
+* Waterlevel (0-100%)
+* Diameter of the sewer pipe (5-150cm)
+* Location
 
-
-Tulossa!
+More coming!
 
 Käydään läpi asiakaspolku, jossa käytetään nimettyjä sidosryhmien edustajia
 
   *  Kuva seurantapalvelun toiminnasta
 
 
-## Palvelun osa-aluejako (Service Domain areas)
+## Service Domain areas
+
+IOTCity Service is consists of service itself and its sub systems.
+Subsystems (19.5.2016 ) are:
+
+* Overflow oy (produces SDN based network solution)
+* Kumos oy (produces computing and machine resources to run the service)
+* IOTCity service
+
 
 IOTCity-palvelu perustuu itse palveluun ja sen alijärjestelmiin (Sub System).
 Alijärjestelmät ovat (19.5.2016 )seuraavat:
