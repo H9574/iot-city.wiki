@@ -1,7 +1,7 @@
 ![](http://student.labranet.jamk.fi/~H9142/cf2016/IoTinity_logos/IoTitude_logo_subtitle.png "Logo of the IoTitude")
 
 
-[About the company]()
+[About the company](https://github.com/JAMK-IT/iot-city/wiki/About-the-company)
 
 [Use cases]()
 
