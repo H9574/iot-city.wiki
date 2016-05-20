@@ -7,6 +7,22 @@
 This is data structure of one measurement sample from one selected meter point.
 
 
+Remember to check
+
+* Time (GMT ?)
+* Location (GPS or pixels?)
+* State of Meter unit (1= Perfect condition, 50 = breaking, 100 = Totally broken)
+* State of meter 
+
+|  Attribute | Value | Size | ? | ? |
+|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
+|  - | - | - | - | - | - |
+
+## Measurement time seri from sewer meter
+
+This is data structure of one measurement sample from one selected meter point.
+
+
 * Time
 * Location
 * Condition (1= Very good, 50 = breaking, 100 = Totally broken)
@@ -14,4 +30,11 @@ This is data structure of one measurement sample from one selected meter point.
 
 |  Attribute | Value | Size | ? | ? |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
+|  - | - | - | - | - | - |
+|  - | - | - | - | - | - |
+|  - | - | - | - | - | - |
+|  - | - | - | - | - | - |
+|  - | - | - | - | - | - |
+|  - | - | - | - | - | - |
+|  - | - | - | - | - | - |
 |  - | - | - | - | - | - |
