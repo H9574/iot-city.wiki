@@ -1,3 +1,6 @@
+![Regular Logo](http://student.labranet.jamk.fi/~H9142/cf2016/IoTinity_logos/IoTitude_logo.png "Regular Logo")
+
+
 ## This is collection of used services and interfaces
 
 
