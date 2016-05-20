@@ -155,6 +155,11 @@ Palvelun tuottamiseen tarvittavat "järjestelmätoimittajat" ovat sijoitettuna l
 
 ![](https://www.lucidchart.com/publicSegments/view/c219ba2a-5c61-406d-881c-44ed55a01878/image.png)
 
+## Business Model Canvas of the service for the public service client
+
+![](http://labranet.jamk.fi/~H9142/cf2016/Business%20Model%20Canvas%20-%20Public%20service%20client%20-%20New%20Page.png)
+
+
 ## IOTCity-palvelun osa-alueet
 
 | Komponentti | Mikä |
