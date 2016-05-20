@@ -68,7 +68,7 @@ Timetable is directional and will be changed over time.
 |:-----:|:-----:|:-----:|:-----:|:-----:|
 | Challenge Factory starting point | 16.5.2016 | 17.5.2016 |  | P1 |
 | Orientation to the assignment and meeting with stakeholders | 18.5.2016 | |  | P1 |
-| Orientation to sectors | 23.5.2016 |  |  | P1 |
+| Orientation to companies | 23.5.2016 |  |  | P1 |
 | Demos  | x.6.2016 |  | P1 |
 | Finish  | 29.7.2016 |  | P1 |
 
