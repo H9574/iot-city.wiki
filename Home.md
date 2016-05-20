@@ -20,5 +20,3 @@
 |New home page for IoTitude has been established! More  coming soon| Lauri | 26.5.2016 |
 
 [Old messages here]()
-
-### Important links
