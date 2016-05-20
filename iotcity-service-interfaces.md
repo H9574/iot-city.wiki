@@ -3,4 +3,5 @@
 
 | Interface name | Server/Service |Client |Type | Server Tecnology | Client technology |
 | :-: |:-: | :-: | :-: | :-: | :-: |
-| Baasbox REST | BAASBOX | INSTAPP | REST | JAVA | Javascript / Ionic |
+| Baasbox REST | BAASBOX | INSTAPP (Android) | REST | JAVA | Javascript / Ionic | 
+| KAA control | KAA | Kakkemeter (Rasberry) | REST |JAVA | JAVA |
