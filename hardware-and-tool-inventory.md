@@ -19,3 +19,4 @@ Jos otatte Raspbianin pussin, lukekaa sen numero ja kirjatkaa tänne, kuittaus t
 | :-: | :-: | :-: | :-: |
 | 21 | Martikainen| 18.5 |  |
 | 9 | Kivistö | 19.5. | |
+| 31 | Martikainen | 19.5 | |
