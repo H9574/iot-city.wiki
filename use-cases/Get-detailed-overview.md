@@ -4,7 +4,7 @@ As a service administrator I want to be able to get the detailed overview in ord
 
 ## Diagram
 
-![](https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Edit_an_article.svg/261px-Edit_an_article.svg.png)
+![](https://www.lucidchart.com/publicSegments/view/85d4ebe5-0c59-4c9f-b6f5-71f7fc7972e5/image.png)
 
 Alkuperäinen lähde: wikipedia.org
 
@@ -21,7 +21,10 @@ Alkuperäinen lähde: wikipedia.org
 ## Use case description
 
 * Service administrator navigates to the service web page.
-* 
+* Service administrator clicks the Detailed overview button.
+* Login form opens.
+* Service administrator fills in username and password.
+* Service administrator clicks Login.
 
 ## Exceptions
 
@@ -31,8 +34,6 @@ Alkuperäinen lähde: wikipedia.org
 	
 ## End result
 
-Field installer has succesfully enabled the meter.
+Service administrator sees a detailed overview of the service.
 
-## Use frequency
 
-Whenever a new meter is installed.

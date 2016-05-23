@@ -1,10 +1,10 @@
-# Enabling the meter after installation
+# Verify the installation
 
-As a field installer I need to enable the meter after installation
+As a field installer I want to verify that I'm installing the correct meter in the right place.
 
 ## Diagram
 
-![](https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Edit_an_article.svg/261px-Edit_an_article.svg.png)
+![](https://www.lucidchart.com/publicSegments/view/074e88aa-e3cb-43c4-b733-3b0f5fb19878/image.png)
 
 Alkuperäinen lähde: wikipedia.org
 
@@ -15,25 +15,16 @@ Alkuperäinen lähde: wikipedia.org
 
 ## Preinformation
 
-* Field installer has installed the meter.
 * Field installer has the mobile application installed, and is logged in.      
+* Field installer has received a work assignment from office installer.
 
 ## Use case description
 
-* Field installer powers on the meter.
-* Field installer navigates to the Enabling view on the mobile application.
-
-Using the QR-code:
-* Field installer clicks the QR-code button.
-* QR-mode opens.
-* Field installer captures the QR-code on the meter.
-* Field installer clicks the Enable button.
-
-Using the serial number:
-* Field installer clicks the Serial number button.
-* Text box asking for a serial number opens.
-* Field installer types in the serial number of the meter.
-* Field installer clicks the Enable button.
+* Field installer travels to the installation location.
+* Field installer navigates to the Work assignments view on the mobile application.
+* Field installer clicks on the work assignment currently in progress.
+* Field installer sees his current coordinates and the installation coordinates in the work assignment, and verifies that the coordinates match.
+* Field installer sees the meter serial number in the work assignment, and verifies that it matches with the meter he is about to install.
 
 ## Exceptions
 
@@ -43,7 +34,7 @@ Using the serial number:
 	
 ## End result
 
-Field installer has succesfully enabled the meter.
+Field installer has succesfully verified that he is installing the correct meter in the right place.
 
 ## Use frequency
 
