@@ -6,7 +6,7 @@ As a service administrator I want to be able to make service requests / tickets 
 
 ![](https://www.lucidchart.com/publicSegments/view/64eda3fc-6472-4efc-aa4a-c720b3ed4855/image.png)
 
-Alkuperäinen lähde: wikipedia.org
+Actor: Service administrator
 
 ## Author Jaakko Pöyhönen
 

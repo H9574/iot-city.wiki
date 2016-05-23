@@ -4,7 +4,7 @@ As a field installer I need to enable the meter after installation
 
 ## Diagram
 
-![](https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Edit_an_article.svg/261px-Edit_an_article.svg.png)
+![](https://www.lucidchart.com/publicSegments/view/c87c2035-f143-41a6-90fd-62ff6e73c10b/image.png)
 
 Alkuperäinen lähde: wikipedia.org
 

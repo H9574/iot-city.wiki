@@ -6,7 +6,7 @@ As a field installer I need to enable the meter after installation
 
 ![](https://www.lucidchart.com/publicSegments/view/c87c2035-f143-41a6-90fd-62ff6e73c10b/image.png)
 
-Alkuperäinen lähde: wikipedia.org
+Actor: Field installer
 
 ## Author Jaakko Pöyhönen
 

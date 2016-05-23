@@ -4,7 +4,7 @@ As a service administrator I want to be able to make service requests / tickets 
 
 ## Diagram
 
-![](https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Edit_an_article.svg/261px-Edit_an_article.svg.png)
+![](https://www.lucidchart.com/publicSegments/view/64eda3fc-6472-4efc-aa4a-c720b3ed4855/image.png)
 
 Alkuperäinen lähde: wikipedia.org
 

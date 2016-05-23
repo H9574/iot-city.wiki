@@ -6,7 +6,7 @@ As a service administrator I want to be able to get the detailed overview in ord
 
 ![](https://www.lucidchart.com/publicSegments/view/85d4ebe5-0c59-4c9f-b6f5-71f7fc7972e5/image.png)
 
-Alkuperäinen lähde: wikipedia.org
+Actor: Service administrator
 
 ## Author Jaakko Pöyhönen
 
