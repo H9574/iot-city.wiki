@@ -3,7 +3,7 @@
 
 [About the company](https://github.com/JAMK-IT/iot-city/wiki/About-the-company)
 
-[Use cases]()
+[Use cases](https://github.com/JAMK-IT/iot-city/wiki/Use-cases-home)
 
 [Requirement Specification](https://github.com/JAMK-IT/iot-city/wiki/Requirement-Specification)
 
