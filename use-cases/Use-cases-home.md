@@ -1,5 +1,6 @@
 ![](http://student.labranet.jamk.fi/~H9142/cf2016/IoTinity_logos/IoTitude_logo_subtitle.png "Logo of the IoTitude")
 
+<!-- Links are broken, don't know how to fix yet. -Ruben -->
 | User | Use case | Version | Link |
 | :-: | :-: | :-: | :-: |
 | official | General overview |  | |
