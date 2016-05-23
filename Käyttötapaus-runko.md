@@ -11,7 +11,11 @@ As an user I want to be able to do ___ in order to ___
 7. As an installer2 (field, Matias Moilanen) I want to be able to receive work assignments from installer1 in order to know what and where to install.  
 8. As an installer2 (field, Matias Moilanen) I want to be able to enable the meter after installation in order to enable reading.  
 9. As an installer2 (field, Matias Moilanen) I want to be able to verify that the installation is made on the right spot with the right meter/device in order to enable reading.  
-10. As an installer2 (field, Matias Moilanen) I want to be able to verify that the installation is made on the right spot with the right meter/device in order to enable reading.  
+10. As a service administrator I want to be able to get the detailed overview in order to manage the system.  
+11. As a service administrator I want to be able to make service requests / tickets in order to pass tasks to office installer.  
+12. As a service administrator I want to be able to distribute information to users in order to satisfy customers.  
+13. As a resident I want to be able to overview the sewer network in order to satisfy my curiosity and/or basic needs.  
+14. As an environment official I want to be able to get raw data through an API in order to get minute details of the system.  
 
 ## KÄYTTÖTAPAUKSEN NIMI esim. Asiakastietojen muutos
 
