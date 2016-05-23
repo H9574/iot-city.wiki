@@ -1,3 +1,8 @@
+As an user I want to be able to do ___ in order to ___
+1. As an official I want to be able to get the general overview in order to make informed decisions.
+2. As an official I want to be able to get quickly information on critical failures in order to make informed decisions.
+3. As an official I want to be able to get the general overview in order to make informed decisions.
+
 ## KÄYTTÖTAPAUKSEN NIMI esim. Asiakastietojen muutos
 
 Yleiskuvaus	Kuvataan lyhyesti mikä on käyttötapauksen tarkoitus/ tehtävä. 
