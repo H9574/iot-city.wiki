@@ -1,39 +1,25 @@
-# Enabling the meter after installation
+# Receive work assignments from office installer
 
-As a field installer I need to enable the meter after installation
+As a field installer I need to be able to receive work assignments from the office installer.
 
 ## Diagram
 
-![](https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Edit_an_article.svg/261px-Edit_an_article.svg.png)
+Add later.
 
-Alkuperäinen lähde: wikipedia.org
+## Author Ruben Laube-Pohto
 
-## Author Jaakko Pöyhönen
-
-  * 23.5.2016 / V 0.1  
-  * Process: Meter installation		
+* 23.5.2016 / V 0.1  
+* Process: Meter installation		
 
 ## Preinformation
 
-* Field installer has installed the meter.
+* There are open work assignments.
 * Field installer has the mobile application installed, and is logged in.      
 
 ## Use case description
 
-* Field installer powers on the meter.
-* Field installer navigates to the Enabling view on the mobile application.
-
-Using the QR-code:
-* Field installer clicks the QR-code button.
-* QR-mode opens.
-* Field installer captures the QR-code on the meter.
-* Field installer clicks the Enable button.
-
-Using the serial number:
-* Field installer clicks the Serial number button.
-* Text box asking for a serial number opens.
-* Field installer types in the serial number of the meter.
-* Field installer clicks the Enable button.
+* Field installer logs in to Instapp.
+* Field installer opens a list of tasks.
 
 ## Exceptions
 
@@ -43,8 +29,8 @@ Using the serial number:
 
 ## End result
 
-Field installer has succesfully enabled the meter.
+Field installer has succesfully received the open work assignments.
 
 ## Use frequency
 
-Whenever a new meter is installed.
+Whenever new meters need to be added.
