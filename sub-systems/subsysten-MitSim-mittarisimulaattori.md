@@ -1,0 +1,67 @@
+![IoTitude Logo](http://student.labranet.jamk.fi/~H9142/cf2016/IoTinity_logos/IoTitude_logo.png "IoTitude Logo")
+
+
+# Alijärjestelmä MitSim-mittarisimulaattori
+
+* Ominaisuuden vastuuhenkilö: Marko Rintamäki
+* Status (Draft/Hyväksytty)
+
+### Kuvaus
+
+MitSim-simulaattorin avulla luodaan luentajärjestelmälle liikennettä virtuaalisista mittaripaikoista. Tavoitteena on simuloida useampia mittaripisteitä luomalla erillisiä prosesseja, jotka ottavat yhteyttä KAA-luentajärjestelmään. 
+Simulaattori suunniteltaessa on otettava huomioon mahdolliuus yhdistää City Skylines-pelin API ja MitSim-simulaattori. Tämän yhdistelmän avulla voidaan ajaa virtuaalista peliympäristöä, kerätä siitä mittaustietoa ja välittää tämä IOTCity-tietokantaan.
+
+Oleellista on, että jokainen mittapaikka käyttäytyy "lähes" samoin, kuin yksittäinen mittari
+
+Mittapaikkojen IP:n generointiin on ajateltu käytettävän Mininet ohjelmistoa.
+
+http://mininet.org/
+  
+
+### Käyttötapaukset (Use Cases)
+
+Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä tai pohjana niille.
+
+* [Use Case 1](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/pohja-kayttotapauskuvaus.md)
+* [Use Case 2](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/pohja-kayttotapauskuvaus.md)
+
+### Alustavat käyttäjätarinat (User Storys)
+
+* Simulaattorin käyttäjän haluan, että voin luoda useita mittapaikkoja
+* Ylläpitäjänä haluan, että simulaattorin tuottama liikenne voidaan erottaa normaaleista mittapaikoista
+* Testaajana haluan, että voin käyttää City Skylines-pelimoottoria generoimaan mittausdataa
+
+### Karkea arkkitehtuuri
+
+![](https://camo.githubusercontent.com/c609ea5e1dbb896f54940e829caef701308ce99d/68747470733a2f2f7777772e6c7563696463686172742e636f6d2f7075626c69635365676d656e74732f766965772f66353336663264342d373435362d346161392d383636302d3664343362656531643733322f696d6167652e706e67)
+
+
+### Ominaisuuteen liittyvät toiminnalliset vaatimukset
+
+* Jokaisella simuloidulla mittapaikalla on itsenäinen data
+* Jokaisella simuloidulla mittapaikalla on itsenäinen IP-osoite
+* Yksittäiset mittapaikat voidaan asettaa tilaan, jolloin niiden luenta menee satunaisesti poikki 
+* Simulaattorin toimintaa säädetään komentorivi parameterein
+* Simulaattorissa ajettava prosessi, on oltava lähellä alkuperäistä rasberry-pi toteutusta
+
+
+### Ominaisuuteen liittävät ei-toiminnalliset vaatimukset
+
+* Testaajana pystyn simuloimaan MitSimin avulla yli 20 mittapaikaa
+
+### Ominaisuuteen liittyvät rajaukset
+
+* MitSim-työkalun on toimittava myös ilman City Skylines peliä (rajoitetusti)
+* MitSim-simulaattorin on oltava ajettavissa Linux, Mac ja Windows ympäristöissä
+
+### Testauksessa huomioitavaa:
+
+* Käyttäjäpalaute on otettava huomioon mahdollisimman aikaisessa vaiheessa
+* 
+
+
+### Status/Aikataulu/Roadmap
+
+| Status | |
+|:----:|:----:|
+| Hyväksytty | 10.5.2016 |
