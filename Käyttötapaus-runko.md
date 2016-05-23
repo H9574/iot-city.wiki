@@ -17,73 +17,48 @@ As an user I want to be able to do ___ in order to ___
 13. As a resident I want to be able to overview the sewer network in order to satisfy my curiosity and/or basic needs.  
 14. As an environment official I want to be able to get raw data through an API in order to get minute details of the system.  
 
-## KÄYTTÖTAPAUKSEN NIMI esim. Asiakastietojen muutos
+# Resident Use Case(s)
 
-Yleiskuvaus	Kuvataan lyhyesti mikä on käyttötapauksen tarkoitus/ tehtävä. 
-Esim. Käyttäjä lisää, muuttaa tai poistaa tietoja
+## Get basic data about the sewage network
 
-## Kuva
+As a resident I want to be able to overview the sewer network in order to satisfy my curiosity and/or basic needs.
+
+## Diagram
 
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Edit_an_article.svg/261px-Edit_an_article.svg.png)
 
 Alkuperäinen lähde: wikipedia.org
 
-###Laatija	Kirjataan laatijan nimi.
+## Laatija	Kirjataan laatijan nimi.
 
   * Päiväys / Versio	Kirjataan laatimispäivä ja versio.
   * Prosessi	Kuvataan mihin prosessiin käyttötapaus kuuluu.
   * Esim. Asiakastietojen käsittelyprosessi.
+
+## Preinformation
+
+* Resident wants to get information about the sewage system.  
+* System has installed meters.  
+* The resident has a computer and access to the internet.  
+
+## Use case description
+
+* Resident navigates to the Iot-city website.
+* Resident searches for the desired area by ex. postal code or address
+* Resident sees :+1: :-1:
+
+## Exceptions
+
+| Code | Name | What to do |
+| :---: | :---: | :---: |
+| Ex1 | Service is down | Notify admin |
+| Ex2 | Meter is broken | Notify admin |
+| Ex3 | User encounters a bug | Notify admin |
 	
-### Käyttäjäroolit	Kuvataan käyttötapauksen käyttäjäroolit	Roolin oikeudet
+## End result
 
-  * rooli 1	esim. käsittelijä	Luku- ja kirjoitusoikeudet
-  * rooli 2	esim. toinen järjestelmä	Luku- ja kirjoitusoikeudet
-  * rooli 3	esim. pääkäyttäjä	Kaikki oikeudet
+Resident get the information he/she was looking for.
 
-### Esitiedot/ehdot	
+## Use frequency
 
-  * Kuvataan käyttötapauksen esiehdot, kuten esim. mitä järjestelmä tietää, mitä tietoja järjestelmä tarvitsee, mitä pitää olla tehtynä, mitä käyttötapaus olettaa, missä tilassa järjestelmä on, jotta käyttötapaus voidaan suorittaa. 	
-  * Esim. Käsittelijä on kirjautunut järjestelmään omilla tunnuksillaan. Käsittelijä on syöttänyt asiakasnumeron järjestelmään. Järjestelmä on hakenut asiakkaan tiedot asiakastietokannasta ja avannut ne käsittelijälle.
-
-### Käyttötapauksen kuvaus
-
-  * 1	Esim. Käsittelijä syöttää ja tallentaa asiakkaan uudet osoitetiedot järjestelmään.
-  * 2	Esim. Järjestelmä tarkistaa osoitetietojen oikeellisuuden (muodollinen tarkistus).
-  * 3	Esim.Järjestelmä hakee yleisrekisterijärjestelmästä (esim VTJ) asiakkaan osoitetiedot. Järjestelmä vertailee osoitetietoja.
-(P1)
-  * 4	Esim. Järjestelmä tallentaa hyväksytyt osoitetiedot kantaan ja ilmoittaa käyttäjälle tietojen tallennuksen onnistumisesta.
-  * 5	
-
-### Poikkeukset
- 
-   * P1	
-
-Esim. P1 Järjestelmä ilmoittaa käyttäjälle, että tiedoissa on eroja. Järjestelmä näyttää käyttäjän syöttämät ja yleisrekisterijärjestelmästä saadut tiedot rinnakkain käsittelijän ruudulla.
-HUOM! Poikkeukset numeroidaan ja kukin sijoitetaan omaan ”lokeroon” ”, jotta niihin voidaan viitata tekstikuvauksesta.(Esim. P1) 
-Poikkeukseen kirjoitetaan vain poikkeus, ei tilannetta/käsittelysääntöä, joka johtaa poikkeukseen, ne on kirjoitettu tekstikuvaukseen tai tarvittaessa käsittelysääntöön. 
-
-Oletusarvoisesti käyttötapauksen suoritus keskeytyy poikkeukseen. Jos ei, siitä on mainittava.
-
-  * P2	
-	
-### Lopputulos	
-
-Kuvataan mikä on käyttötapauksen lopputulos. Esim. Asiakkaan tietoja on päivitetty. Tiedot on tallennettu tietokantaan. Asiakkaalle on lähetetty vahvistus tietojen päivittämisestä.
-Muut vaatimukset v1	Kuvataan mitä muita vaatimuksia käyttötapaukselle asetetaan toiminnallisten vaatimusten lisäksi.
-Esim. Asiakastietojen haku perustietorekisteristä ei saa kestää yli 25sek.
-v2	
-v3	
-
-### Käyttötiheys	Kuvataan, kuinka usein käyttötapausta suoritetaan..
-
-Esim. Muutoksia tehdään n.100/päivässä
-
-### Muuta	Kuvataan muita käyttötapaukseen liittyviä oleellisia tietoja, kuten avoimia asioita, viittauksia käytettäviin koodistoihin jne.
-
-
-
-# Lähde
-
-Tämä wiki-dokumentin runko pohjautuu [Julkisenhallinnon suosituksiin](http://www.jhs-suositukset.fi/web/guest/jhs/recommendations/173)
-
-Kiitokset alkuperäisen tekijöille!
+Calls from an ip restricted to 10 req / 15 min.
