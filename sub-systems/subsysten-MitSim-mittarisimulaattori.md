@@ -66,7 +66,7 @@ Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 
 |virtausnopeus|vedenpinta|lämpötila|happamuus|paine|
 |---|---|---|---|---|
-|m/s^2|m|C|---|Pa|
+|m/s^2|m|C|pH|Pa|
 
 2. Jokaisella simuloidulla mittapaikalla on itsenäinen IP-osoite
 3. Yksittäiset mittapaikat voidaan asettaa tilaan, jolloin niiden luenta menee satunaisesti poikki 
