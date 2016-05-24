@@ -4,7 +4,8 @@ As a resident I want to be able to overview the sewer network in order to satisf
 
 ## Diagram
 
-![](https://www.lucidchart.com/publicSegments/view/6b25a49c-5644-4b1a-9602-3758a8c312b2/image.png)
+![](https://www.lucidchart.com/publicSegments/view/6b25a49c-5644-4b1a-9602-3758a8c312b2/image.png)  
+
 Actor: resident
 
 ## Laatija	Kirjataan laatijan nimi.
