@@ -93,10 +93,10 @@ tyyppi
 
 |avain|lyhenne|tyyppi|selite|
 |---|---|---|---|---|
-|---|---|suora|---|
-|---|---|haarayhde|---|
-|---|---|kaksoishaara|---|
-|---|---|kulmayhde|---|
+|---|s|suora|suora putki|
+|---|hy|haarayhde|Jakaantuu kahteen suuntaan joko t tai y mallisesti|
+|---|kh|kaksoishaara|jakaantuu kolmeen suuntaan x-maisesti|
+|---|ky|kulmayhde|mutka|
 
 materiaali
 
