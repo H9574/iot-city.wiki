@@ -4,7 +4,7 @@
 | :-: | :-: | :-: | :-: |
 | official | Get general overview |  | [link](Get-general-overview) |
 | official | Get information on critical failures |  | [link](Get-information-on-critical-failures) |
-| official | Send assignment for install and repair |  | |
+| official | Send assignment for install and repair |  | [link](Send-assignment-for-install-and-repair) |
 | Office installer | Receive work assignments |  | |
 | Office installer | Update and configure measurement meters |  | [link](Update-measurement-meters) |
 | Office installer | Get detailed overview |  |  |
