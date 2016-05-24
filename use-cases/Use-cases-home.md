@@ -15,6 +15,6 @@
 | Service administrator | Get detailed overview |  | [link](use-cases/Get-detailed-overview.md) |
 | Service administrator | Make service requests / tickets |  | [link](use-cases/Make-service-request.md) |
 | Service administrator | Distribute information to users |  | |
-| Resident | Overview the sewer network |  |  |
+| Resident | Overview the sewer network |  | [link](use-cases/Overview-the-sewer-network.md) |
 | Environment official | Get raw data through an API |  | |
 
