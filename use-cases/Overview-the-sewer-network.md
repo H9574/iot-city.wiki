@@ -8,11 +8,10 @@ As a resident I want to be able to overview the sewer network in order to satisf
 
 Actor: resident
 
-## Laatija	Kirjataan laatijan nimi.
+## Author
 
-  * Päiväys / Versio	Kirjataan laatimispäivä ja versio.
-  * Prosessi	Kuvataan mihin prosessiin käyttötapaus kuuluu.
-  * Esim. Asiakastietojen käsittelyprosessi.
+  * 24.5.2016 / V 0.1	
+  * Process: Normal use
 
 ## Preinformation
 
