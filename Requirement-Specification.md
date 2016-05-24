@@ -222,7 +222,7 @@ Palvelun tuottamiseen tarvittavat "järjestelmätoimittajat" ovat sijoitettuna l
 ### Ominaisuus 3
 ### Ominaisuus 4
 
-## Käyttötapaukset
+## [Käyttötapaukset](https://github.com/JAMK-IT/iot-city/wiki/Use-cases-home)
 
 ### Tärkeimmät käyttötapaukset kuvana
 
