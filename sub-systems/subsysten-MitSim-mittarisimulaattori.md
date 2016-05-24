@@ -40,26 +40,23 @@ Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 
 + Jokaisella simuloidulla mittapaikalla on itsenäinen data
 
-|nimi|maa|kaupunki|postinumero|sijainti/koordinaatti|korkeus merenpinnasta|
-|---|---|---|---|---|---|
-|---|---|---|---|---|m|
-
-|halkaisija|materiaali|tyyppi|lujuus|tila|
-|---|---|---|---|---|
-|m|Cu|suora|SN4|on|
-|---|rst|haarayhde|SN8|off|
-|---|mp|kaksoishaara|---|not responding|
-|---|mkmp|kulmayhde|---|---|
-|---|PEH|---|---|---|
-|---|PEM|---|---|---|
-|---|PEX|---|---|---|
-|---|PP|---|---|---|
-|---|PVC|---|---|---|
-|---|vr|---|---|---|
-
-|virtausnopeus|vedenpinta|lämpötila|happamuus|paine|
-|---|---|---|---|---|
-|m/s^2|m|C|pH|Pa|
+|nimi|
+|---|
+|maa|
+|kaupunki|
+|postinumero|
+|sijainti/koordinaatti|
+|korkeus merenpinnasta|
+|halkaisija|
+|materiaali|
+|tyyppi|
+|lujuus|
+|tila|
+|virtausnopeus|
+|vedenpinta|
+|lämpötila|
+|happamuus|
+|paine|
 
 + Jokaisella simuloidulla mittapaikalla on itsenäinen IP-osoite
 + Yksittäiset mittapaikat voidaan asettaa tilaan, jolloin niiden luenta menee satunaisesti poikki 
