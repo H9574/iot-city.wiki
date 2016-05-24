@@ -40,8 +40,9 @@ Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 
 + Jokaisella simuloidulla mittapaikalla on itsenäinen data
 
-|nimi|
+|tarvittavat tiedot:|
 |---|
+|nimi|
 |maa|
 |kaupunki|
 |postinumero|
