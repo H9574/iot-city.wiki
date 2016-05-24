@@ -39,6 +39,11 @@ Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
 
 * Jokaisella simuloidulla mittapaikalla on itsenäinen data
+1. veden virtaamisnopeus
+2. pinnanon korkeus
+3. veden lämpötila
+4. veden happamuus
+5. veden paine
 * Jokaisella simuloidulla mittapaikalla on itsenäinen IP-osoite
 * Yksittäiset mittapaikat voidaan asettaa tilaan, jolloin niiden luenta menee satunaisesti poikki 
 * Simulaattorin toimintaa säädetään komentorivi parameterein
