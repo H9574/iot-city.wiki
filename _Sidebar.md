@@ -1,6 +1,6 @@
 [Homepage](https://github.com/JAMK-IT/iot-city/wiki)  
 [About the company](https://github.com/JAMK-IT/iot-city/wiki/About-the-company)  
-[Use Cases]()  
+[Use Cases](https://github.com/JAMK-IT/iot-city/wiki/Use-cases-home)  
 [Requirement Specification](https://github.com/JAMK-IT/iot-city/wiki/Requirement-Specification)  
 [Data Structures](https://github.com/JAMK-IT/iot-city/wiki/iotcity-data-structures)  
 [Service Interfaces](https://github.com/JAMK-IT/iot-city/wiki/iotcity-service-interfaces)  
