@@ -4,7 +4,7 @@ As a field installer I want to verify that I'm installing the correct meter in t
 
 ## Diagram
 
-![](https://www.lucidchart.com/publicSegments/view/074e88aa-e3cb-43c4-b733-3b0f5fb19878/image.png)
+![](https://www.lucidchart.com/publicSegments/view/36dadd3a-1720-4f04-909b-fc3b1a7f1fdf/image.png)
 
 Actor: Field installer
 

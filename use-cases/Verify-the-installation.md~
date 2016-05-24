@@ -6,7 +6,7 @@ As a field installer I want to verify that I'm installing the correct meter in t
 
 ![](https://www.lucidchart.com/publicSegments/view/074e88aa-e3cb-43c4-b733-3b0f5fb19878/image.png)
 
-Alkuperäinen lähde: wikipedia.org
+Actor: Field installer
 
 ## Author Jaakko Pöyhönen
 
