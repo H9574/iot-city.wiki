@@ -3,8 +3,9 @@
 As an environment official I want to be able to get raw data through an API in order to get minute details of the system.
 
 ## Diagram
+![](https://www.lucidchart.com/publicSegments/view/9a1b2f0f-63bd-43d1-8d27-d58f821f9d28/image.png)
 
-Add later
+Actor: environment official
 
 ## Author Ruben Laube-Pohto
 
