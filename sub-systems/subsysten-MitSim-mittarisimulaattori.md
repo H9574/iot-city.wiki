@@ -38,16 +38,32 @@ Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
 
-* Jokaisella simuloidulla mittapaikalla on itsenäinen data
-1. veden virtaamisnopeus
-2. pinnanon korkeus
-3. veden lämpötila
-4. veden happamuus
-5. veden paine
-* Jokaisella simuloidulla mittapaikalla on itsenäinen IP-osoite
-* Yksittäiset mittapaikat voidaan asettaa tilaan, jolloin niiden luenta menee satunaisesti poikki 
-* Simulaattorin toimintaa säädetään komentorivi parameterein
-* Simulaattorissa ajettava prosessi, on oltava lähellä alkuperäistä rasberry-pi toteutusta
+1. Jokaisella simuloidulla mittapaikalla on itsenäinen data
+
+* veden virtaamisnopeus
+* pinnanon korkeus
+* veden lämpötila
+* veden happamuus
+* veden paine
+
+|nimi|maa|kaupunki|postinumero|sijainti/koordinaatti|korkeus merenpinnasta|
+|---|---|---|---|---|---|
+
+|halkaisija|materiaali|tyyppi|lujuus|tila|
+|---|---|---|---|---|
+|m|---|suora|SN4|on|
+|---|---|haarayhde|SN8|off|
+|---|---|---|kaksoishaara|not responding|
+|---|---|---|kulmayhde|---|
+
+|virtausnopeus|vedenpinta|lämpötila|happamuus|paine|
+|---|---|---|---|---|
+|m/s^2|m|C|---|Pa|
+
+2. Jokaisella simuloidulla mittapaikalla on itsenäinen IP-osoite
+3. Yksittäiset mittapaikat voidaan asettaa tilaan, jolloin niiden luenta menee satunaisesti poikki 
+4. Simulaattorin toimintaa säädetään komentorivi parameterein
+5. Simulaattorissa ajettava prosessi, on oltava lähellä alkuperäistä rasberry-pi toteutusta
 
 
 ### Ominaisuuteen liittävät ei-toiminnalliset vaatimukset
