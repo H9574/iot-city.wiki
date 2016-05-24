@@ -91,7 +91,7 @@ dbo.putki
 |nimi/tunnus|merkkijono|15|---|UQ|1|---|
 |maa_avain|viittaus|3|---|FK|1|---|
 |kaupunki_avain|viittaus|---|---|FK|1|---|
-|postinumero_avain|viittaus|---|---|FK|1|---|
+|posti_avain|viittaus|---|---|FK|1|---|
 |sijainti/koordinaatti|merkkijono|---|---|UQ|1|---|
 |korkeus|merkkijono|---|---|---|1|---|
 |halkaisija|merkkijono|---|---|---|1|---|
