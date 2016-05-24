@@ -4,7 +4,9 @@ As an official I want to be able to get information on critical failures in orde
 
 ## Diagram
 
-Add later
+![](https://www.lucidchart.com/publicSegments/view/1708dae9-4b8c-4b04-99e9-01a97858dafb/image.png)
+
+Actor: official
 
 ## Author Ruben Laube-Pohto
 
