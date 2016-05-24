@@ -12,7 +12,7 @@
 | Field installer | Enable the meter after installation |  | [link](Enable-the-meter-after-installation) |
 | Field installer  | Verify the installation |  | [link](Verify-the-installation) |
 | Service administrator | Get detailed overview |  | [link](Get-detailed-overview) |
-| Service administrator | Make service requests / tickets |  | [link](Make-service-request) |
+| Service administrator | Make service requests / tickets |  | [link](Make-service-requests) |
 | Service administrator | Distribute information to users |  | |
 | Resident | Overview the sewer network |  | [link](Overview-the-sewer-network) |
 | Environment official | Get raw data through an API |  | |
