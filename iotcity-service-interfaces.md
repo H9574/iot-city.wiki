@@ -11,3 +11,6 @@ Add more interfaces after talking with Kumos and Overflow.
 | Baasbox REST | BAASBOX | INSTAPP (Android) | REST | JAVA | Javascript (AngularJS) / Ionic | 
 | KAA control | KAA | Kakkemeter (Rasberry) | REST |JAVA | JAVA |
 | 'Aplikaatio' REST | 'Aplikaatio' | BaasBox | REST |  |  |
+| Official portal |  |  |  |  |  |
+| Citizen portal |  |  |  |  |  |
+| Mobile Application |  |  |  |  |  |
