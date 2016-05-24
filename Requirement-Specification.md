@@ -5,7 +5,7 @@
 This document is a "living"-document, which is updated regularly. The structure can, and will be edited! The goal is to create a document which merges service design and software design together seamlessly.
 
 ## IOT CITY Service requirement specification
-Document version number 0.2 18.5.2016
+Document version number 0.2 24.5.2016
 
 ### Material classification
 
@@ -16,6 +16,15 @@ Public
 * Public (Idea: Marko "NarsuMan" Rintamäki 2016)
 
 ## Table of Contents
+
+<!-- ToC is not complete -Ruben -->
+[Introduction]()  
+[Identified stakeholders and customers to the service/software]()  
+[Stakeholders map from the personas viewpoints]()  
+[General Customer Journey]()  
+[Service Domain areas]()  
+[Business Model Canvas of the service for the public service client]()  
+[Risks]()  
 
 ## Introduction
 
@@ -30,7 +39,7 @@ Goal of this Challenge is to gather interested students and organizations togeth
 In short IOTCity service is reference implementation of the system, which is used to collect measurement data from fictional town district. Goal is to collect measurement data from sewer pipes.
 
 Example metrizable parameters include flow rate, waterlevel and different alarm tiers. The industry of the service is chosen arbitrarily by buyer of the project but the project still answers to real world problems.
-The goal of the assignment is to introduce students to the problems of the IOT in as many fields as possible. 
+The goal of the assignment is to introduce students to the problems of the IOT in as many fields as possible.
 
 Implementation of the service is based on compatibility of few already existing software.
 
@@ -53,7 +62,7 @@ Piippukatu 2, 40100 Jyväskylä Room D555
 
 JAMK Challenge Factory 2016
 Piippukatu 2, 40100 Jyväskylä
-  
+
   * Kuka on toimittaja, yhteistiedot ?
   * Jos tiedot on projektisuunnitelmassa, niin linkit tänne!
 
@@ -63,11 +72,11 @@ Timetable is directional and will be changed over time.
 
 
   * Initial timetable for what will be done and when
- 
 
 
 
-| Sprint | Start | End | | | 
+
+| Sprint | Start | End | | |
 |:-----:|:-----:|:-----:|:-----:|:-----:|
 | Challenge Factory starting point | 16.5.2016 | 17.5.2016 |  | P1 |
 | Orientation to the assignment and meeting with stakeholders | 18.5.2016 | |  | P1 |
@@ -88,25 +97,25 @@ Tässä kappaleessa kuvataan kuka on kiinnostunut CityIOT-palvelusta tai haluaa 
 
 ### Identified stakeholders
 
-* JAMK software-, network-, media- ja cybertechnology sectors 
-* Digia 
+* JAMK software-, network-, media- ja cybertechnology sectors
+* Digia
 * Digile N4S research program
 * Digile Cyber Trust research program
 * Tekes
-* Challenge Factory 2016-group 
+* Challenge Factory 2016-group
 * Other companies from this field
 
 ### Personas related to service
 
-Identified personas, which are created to help develop service 
+Identified personas, which are created to help develop service
 
-  * [Resident 1](persoonakuvaukset) 
-  * [Technician 1](persoonakuvaukset) 
-  * [Technician 2](persoonakuvaukset) 
-  * [Enviroment inspector](persoonakuvaukset) 
-  * [Official 1](persoonakuvaukset) 
-  * [Supervisor 1](persoonakuvaukset) 
-  * [Activist 1 ](persoonakuvaukset) 
+  * [Resident 1](persoonakuvaukset)
+  * [Technician 1](persoonakuvaukset)
+  * [Technician 2](persoonakuvaukset)
+  * [Enviroment inspector](persoonakuvaukset)
+  * [Official 1](persoonakuvaukset)
+  * [Supervisor 1](persoonakuvaukset)
+  * [Activist 1 ](persoonakuvaukset)
   * [Tester 1](persoonakuvaukset)
 
 Muut  
@@ -152,7 +161,7 @@ Alijärjestelmät ovat (19.5.2016 )seuraavat:
 
 * verkkoratkaisut (Tuottaa SDN-pohjaisen luentaverkon ja muun projektityöskentelyn)
 * pilvi-infra (Tuottaa laskenta/koneresurssit palvelun pyörittämiseen)
-* IOTCity palvelu 
+* IOTCity palvelu
 
 Palvelun tuottamiseen tarvittavat "järjestelmätoimittajat" ovat sijoitettuna loogisesti seuraaviin tilohin:
 
@@ -175,8 +184,8 @@ Palvelun tuottamiseen tarvittavat "järjestelmätoimittajat" ovat sijoitettuna l
 | Luentapalvelu | |
 | Instapp | Asentajan-applikaatio |
 | Instapp-database | valtuutuskanta |
-| Ajoympäristö | | 
-| Orkestrointi | | 
+| Ajoympäristö | |
+| Orkestrointi | |
 | IOT City-simulaattori |
 
 ![](https://www.lucidchart.com/publicSegments/view/f536f2d4-7456-4aa9-8660-6d43bee1d732/image.png)
@@ -217,7 +226,7 @@ Palvelun tuottamiseen tarvittavat "järjestelmätoimittajat" ovat sijoitettuna l
 * SDN-verkko
 * Mittalaitteen hyväksyntä luentaan
 
-### Ominaisuus 1 - 
+### Ominaisuus 1 -
 ### Ominaisuus 2 - mittarointi ohjelmisto (KakkeMeter)
 ### Ominaisuus 3
 ### Ominaisuus 4
@@ -249,7 +258,7 @@ Palvelun tuottamiseen tarvittavat "järjestelmätoimittajat" ovat sijoitettuna l
    * Tunnistetaan ohjelmistoon/palveluun liittyviä riskejä..
    * [Riskienhallinta](https://fi.wikipedia.org/wiki/Riskienhallinta)
 
-| Riski ID | Kuvaus | Tyyppi | Osa-alue | Vastuullinen | Prioriteetti | 
+| Riski ID | Kuvaus | Tyyppi | Osa-alue | Vastuullinen | Prioriteetti |
 |:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
 |RISK001| Teknologiat eivät toimi | - | P1 |
 |RISK002|  | Toiminnnallinen |  | P5 |
@@ -257,14 +266,14 @@ Palvelun tuottamiseen tarvittavat "järjestelmätoimittajat" ovat sijoitettuna l
 
   * Miten taulukoita luetaan: P1 = Erittäin tärkeä, P3 = Oleellinen, P5 = Triviaali
 
-## Yleiset vaatimukset 
+## Yleiset vaatimukset
 
 
 ### Toiminnalliset vaatimukset - functional requirements
 
 * Tässä osiossa voidaan nostaa esiin huomioitavia tärkeitä vaatimuksia, jotka on hyvä pitää mielessä!
 
-| Vaatimus ID | Kuvaus | Tyyppi | Osa-alue | Vastuullinen | Prioriteetti | 
+| Vaatimus ID | Kuvaus | Tyyppi | Osa-alue | Vastuullinen | Prioriteetti |
 |:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
 |YVA0001| Palvelun täytyy toimia Android versiosssa 4.x alkaen | Tekninen | "ASAP"-tuotantotiimi | P1 |
 |YVA0002| Palvelun täytyy toimia Windows Phonessa | totetutus |  "ASAP"-tuotantotiimi | P2 |
@@ -272,7 +281,7 @@ Palvelun tuottamiseen tarvittavat "järjestelmätoimittajat" ovat sijoitettuna l
 
 ### Ei-toiminnalliset / laadulliset vaatimukset
 
-| Vaatimus ID | Kuvaus | Tyyppi | Osa-alue | Vastuullinen | Prioriteetti | 
+| Vaatimus ID | Kuvaus | Tyyppi | Osa-alue | Vastuullinen | Prioriteetti |
 |:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
 |VAL0201| Palvelun pitää skaalatua tarvittaessa tuhanteen mittapaikalle | Skaalautuvuus | - | P1 |
 |VAL0202| Palvelun saatavuus on oltava 99.1 % | Stabiilisuus |  "ASAP"-tuotantotiimi | P5 |
@@ -287,9 +296,9 @@ Palvelun tuottamiseen tarvittavat "järjestelmätoimittajat" ovat sijoitettuna l
 ![](https://www.lucidchart.com/publicSegments/view/5b1efd00-84c3-4f33-8136-f0fd0be19dcd/image.png)
 
 
-  * Tämä osio voidaan sisällyttää osaksi teknistä suunnittelua. 
+  * Tämä osio voidaan sisällyttää osaksi teknistä suunnittelua.
   * Vaatimusmäärittelyssä voi kuitenkin olla  hyvä tarvittaessa kuvata yleistä totetutusta ja siihen liittyviä ongelmakohtia
-  
+
 
 
    * [Esimerkki elävästä elämästä](https://confluence.csc.fi/display/OPHPALV/Koodistopalvelun+tekninen+dokumentaatio)
@@ -350,7 +359,7 @@ Toiminnallisuudet ja toteuttamisjärjestys
   *     
 
 
-### Priorisointi 
+### Priorisointi
 
 
   * Miten taulukoita luetaan: P1 = Erittäin tärkeä, P3 = Oleellinen, P5 = Triviaali
