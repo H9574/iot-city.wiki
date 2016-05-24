@@ -4,7 +4,9 @@ As an official I want to be able to send assignment for install and repair in or
 
 ## Diagram
 
-Add later
+![](https://www.lucidchart.com/publicSegments/view/e5d84921-14fd-4136-b3bc-ba6af0b96ded/image.png)
+
+Actor: official
 
 ## Author Ruben Laube-Pohto
 
