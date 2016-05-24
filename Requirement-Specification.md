@@ -19,11 +19,11 @@ Public
 
 <!-- ToC is not complete -Ruben -->
 [Introduction](#introduction)  
-[Identified stakeholders and customers to the service/software]()  
-[Stakeholders map from the personas viewpoints]()  
-[General Customer Journey]()  
-[Service Domain areas]()  
-[Business Model Canvas of the service for the public service client]()  
+[Identified stakeholders and customers to the service/software](#identified-stakeholders-and-customers-to-the-servicesoftware)  
+[Stakeholders map from the personas viewpoints](#stakeholders-map-from-the-personas-viewpoints)  
+[General Customer Journey](#general-customer-journey)  
+[Service Domain areas](#service-domain-areas)  
+[Business Model Canvas of the service for the public service client](#business-model-canvas-of-the-service-for-the-public-service-client)  
 [Risks](#risks)  
 
 ## Introduction
