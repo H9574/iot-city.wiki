@@ -282,29 +282,42 @@ Palvelun tuottamiseen tarvittavat "järjestelmätoimittajat" ovat sijoitettuna l
 | P2 | 50 / 60 |
 | P3 | Not very likely |
 
-## Yleiset vaatimukset
+## Yleiset vaatimukset 
 
 
-### Toiminnalliset vaatimukset - functional requirements
+### Functional requirements
 
 * Tässä osiossa voidaan nostaa esiin huomioitavia tärkeitä vaatimuksia, jotka on hyvä pitää mielessä!
 
-| Vaatimus ID | Kuvaus | Tyyppi | Osa-alue | Vastuullinen | Prioriteetti |
+| Requirement ID | Description | Type | Field | Responsible | Priority | 
 |:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
-|YVA0001| Palvelun täytyy toimia Android versiosssa 4.x alkaen | Tekninen | "ASAP"-tuotantotiimi | P1 |
-|YVA0002| Palvelun täytyy toimia Windows Phonessa | totetutus |  "ASAP"-tuotantotiimi | P2 |
-|YVA0003| Palvelun täytyy toimia Windows 95:ssa, koska johtajalla on moinen koneessaan! | totetuts |  "ASAP"-tuotantotiimi | P5 |
+|YVA0001| Mobile application has to work on Android 4.x and newer. | Technical | Mobile application |  | P1 |
+|YVA0002| Service web page has to work on most new web browsers. | Technical | Web page |  | P1 |
+|YVA0003| Service web page has to have an option to show information on critical failures. | Implementation | Web page |  | P2 |
+|YVA0004| Administrator view of the service web page has to have a function to reboot a device. | Implementation | Web page |  |  |
+|YVA0005| Administrator view of the service web page has to have a function to send service requests to installer. | Implementation | Web page |  |  |
+|YVA0006| Installer view of the service web page has to have a function to add a new device to map. |  | Web page |  |  |
+|YVA0007| Installer view of the service web page has to have a function to remotely push updates to devices. |  | Web page |  |  |
+|YVA0008| Installer view of the service web page has to have a function to remotely configure devices. |  | Web page |  |  |
+|YVA0009| Installer mobile application has to have a function to enable installed device for reading. |  | Mobile application |  |  |
+|YVA0010| The service has to have a public API and API documentation. |  |  |  |  |
+|YVA0011| Installer view of the service web page has to have a function to enable or disable the reading of a device. |  | Web page |  |  |
+|YVA0012| Administrator and installer views of the service web page has to have an option to list all the devices. | Implementation | Web page |  |  |
+|YVA0013|  |  |  |  |
 
-### Ei-toiminnalliset / laadulliset vaatimukset
 
-| Vaatimus ID | Kuvaus | Tyyppi | Osa-alue | Vastuullinen | Prioriteetti |
+### Non-functional requirements
+
+| Requirement ID | Description | Type | Field | Responsible | Priority | 
 |:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
-|VAL0201| Palvelun pitää skaalatua tarvittaessa tuhanteen mittapaikalle | Skaalautuvuus | - | P1 |
-|VAL0202| Palvelun saatavuus on oltava 99.1 % | Stabiilisuus |  "ASAP"-tuotantotiimi | P5 |
-|VAL0203| Käyttäjän tiedot on salattavat | Tietoturva |  "ASAP"-tuotantotiimi | P3 |
+|VAL0201| The service has to be able to scale up to 1000 measurement menters. | Scalability |  |  | P1 |
+|VAL0202| Availability of the service has to be 99.1 % | Stability |  |  | P5 |
+|VAL0203| User information has to be encrypted. | Security |  |   | P3 |
+|VAL0204|  |  |  |  |  |
 
 
 * Miten taulukoita luetaan: P1 = Erittäin tärkeä, P3 = Oleellinen, P5 = Triviaali
+
 
 
 ## IOTCity-järjestelmän karkea arkkitehtuuri:
