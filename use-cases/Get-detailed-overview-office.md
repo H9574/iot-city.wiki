@@ -28,7 +28,7 @@ Add later
 
 | Code | Name | What to do |
 | :---: | :---: | :---: |
-| Ex1 | Service is down | Call the office installer |
+| Ex1 | Service is down | Contact support |
 
 ## End result
 
