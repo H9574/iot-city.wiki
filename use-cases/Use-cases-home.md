@@ -13,7 +13,7 @@
 | Field installer  | Verify the installation |  | [link](Verify-the-installation) |
 | Service administrator | Get detailed overview |  | [link](Get-detailed-overview) |
 | Service administrator | Make service requests / tickets |  | [link](Make-service-requests) |
-| Service administrator | Distribute information to users |  | |
+| Service administrator | Distribute information to users |  | [link](Distribute-information-to-users) |
 | Service administrator | List malfunctioned devices |  | [link](List-malfunctioned-devices) |
 | Resident | Overview the sewer network |  | [link](Overview-the-sewer-network) |
 | Environment official | Get raw data through an API |  | |
