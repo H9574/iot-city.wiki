@@ -82,6 +82,14 @@ Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 ## Tietokanta arkkitehtuuri
 ###Taulut ja käsitemalli
 
+tila
+
+|avain|lyhenne|tila|
+|---|---|---|
+|---|1|on|
+|---|0|off|
+|---|2|unknown|
+
 lujuus
 
 |avain|lujuus|selite|
