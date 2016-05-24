@@ -253,18 +253,34 @@ Palvelun tuottamiseen tarvittavat "järjestelmätoimittajat" ovat sijoitettuna l
 
    * [Esimerkki4](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/kayttotapauskuvauksen-pohja.md)
 
-## Riskit  (Risks)
+## Risks
 
-   * Tunnistetaan ohjelmistoon/palveluun liittyviä riskejä..
-   * [Riskienhallinta](https://fi.wikipedia.org/wiki/Riskienhallinta)
+| RISK ID |	DESCRIPTION | CONSEQUENCES | (S)EVERITY | (P)ROBABILITY | WHO'S RESPONSIBLE? | SOLUTION |
+|:----|:----|:----|:----|:----|:----|:----|:----|
+| RISK01 | A member can't fulfill his/her duties on time | Sprint is delayed | S2 | P2 | - | Finish the previous tasks before the next sprint |
+| RISK02 | Group doesn't understand what the client wants | Finished product doesn't match the client's expectations | S2 | P2 | - | Find out what has been understood correctly and start building on that |
+| RISK03 | Timeschedule plannings are insufficient | Product is not finished on given delivery date | S3 | P3 | - | Spread the work tasks evenly |
+| RISK04 | A group member disappears | The project is delayed | S2 | P3 | - | Keep the rest of the group functional |
+| RISK05 | A group member gets ill | The project is delayed | S3 | P2 | - | Try to patch the ill persons contribution |
+| RISK06 | Project group can't share work tasks | Some member are overworked while others have nothing to do | S2 | P3 | - | 	Try to include idle members to active tasks |
+| RISK07 | Customer don't have time to meet | Problems to understand client | S2 | P3 | - | Try to get a meeting soon as possible |
+| RISK08 | Customer disappears | The funding ends | S1 | P3 | - | Actively try to have contact with the customer |
+| RISK09 | Workstation breaks | Can't work | S3 | P3 | - | All work should be kept backed up on the cloud |
+| RISK10 | Chosen technologies don't work together | System architecture compromised | S2 | P2 | - | Find alternative ways to provide functionality |
+| RISK11 | Members can't access the physical workspace |  Members are unable to work | S2 | P3 | - | Members should get keys to access the workspace |
+| RISK12 | Assigned members are unable to understand their task | Members don't know what to do | S3 | P2 | - | Members should seek help from others and spend time learning the subject |
+| RISK13 | Team member decides to leave on a vacation | A member is not available for work | S3 | P2 | - | Members should inform others as early as possible so they can adjust |
+<!-- template: | RISK00 |  |  |  |  |  |  | -->
 
-| Riski ID | Kuvaus | Tyyppi | Osa-alue | Vastuullinen | Prioriteetti |
-|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
-|RISK001| Teknologiat eivät toimi | - | P1 |
-|RISK002|  | Toiminnnallinen |  | P5 |
-|RISK003| Heikon verkkoyhteyden vaikutus palvelun käyttöön | Toiminnnallinen | - | P3 |
-
-  * Miten taulukoita luetaan: P1 = Erittäin tärkeä, P3 = Oleellinen, P5 = Triviaali
+| CODE | DESCRIPTION |
+|:----:|:----:|
+| S1 | Serious trouble! |
+| S2 | Project getting delayed |
+| S3 | Little bit effect, able to handle |
+| S666 | Comparable to catastrophic implosion of the very fabric of the world that renders the work of the team irrelevant |
+| P1 | Very likely to happen |
+| P2 | 50 / 60 |
+| P3 | Not very likely |
 
 ## Yleiset vaatimukset
 
