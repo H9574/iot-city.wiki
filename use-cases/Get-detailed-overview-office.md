@@ -3,8 +3,9 @@
 I want to be able to get the detailed overview in order to manage the system.
 
 ## Diagram
+![](https://www.lucidchart.com/publicSegments/view/29bebd29-7a49-41cb-bac1-493afc4f21f2/image.png)
 
-Add later
+Actor: office installer
 
 ## Author Ruben Laube-Pohto
 
