@@ -159,7 +159,7 @@ dbo.materiaali
 |---|---|---|---|---|---|---|
 |avain|kokonaisluku|---|32bt|PK, UQ, Auto|1|Surregaatti|
 |lyhenne|merkkijono|5|---|---|1|---|
-|materiaali|merkkijono|50|---|---|---|1|---|
+|materiaali|merkkijono|50|---|---|1|---|
 |selite|merkkijono|100|---|---|0|---|
 |soveltuvuus_avain|viite|100|---|FK|0|---|
 
