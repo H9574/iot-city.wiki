@@ -81,6 +81,74 @@ Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 * Käyttäjäpalaute on otettava huomioon mahdollisimman aikaisessa vaiheessa
 * 
 
+### Tietokanta arkkitehtuuri
+
+dbo.putki
+
+|nimi|tyyppi|pituus|koko|määre|pakollisuus|huomioita|
+|---|---|---|---|---|---|---|
+|avain|kokonaisluku|---|32bt|PK, UQ, Auto|1|Surregaatti|
+|nimi/tunnus|merkkijono|15|---|UQ|1|---|
+|maa_avain|viittaus|3|---|FK|1|---|
+|kaupunki_avain|---|---|---|---|---|---|
+|postinumero_avain|---|---|---|---|---|---|
+|sijainti/koordinaatti|---|---|---|---|---|---|
+|korkeus|---|---|---|---|---|---|
+|halkaisija|---|---|---|---|---|---|
+|materiaali_avain|---|---|---|---|---|---|
+|tyyppi_avain|---|---|---|---|---|---|
+|lujuus_avain|---|---|---|---|---|---|
+|tila_avain|---|---|---|---|---|---|
+|virtausnopeus|---|---|---|---|---|---|
+|vedenpinta|---|---|---|---|---|---|
+|lämpötila|---|---|---|---|---|---|
+|happamuus|---|---|---|---|---|---|
+|paine|---|---|---|---|---|---|
+
+dbo.lujuus
+
+|nimi|tyyppi|pituus|koko|määre|pakollisuus|huomioita|
+|---|---|---|---|---|---|---|
+|avain|kokonaisluku|---|32bt|PK, UQ, Auto|1|Surregaatti|
+
+dbo.maa
+
+|nimi|tyyppi|pituus|koko|määre|pakollisuus|huomioita|
+|---|---|---|---|---|---|---|
+|avain|kokonaisluku|---|32bt|PK, UQ, Auto|1|Surregaatti|
+
+dbo.kaupunki
+
+|nimi|tyyppi|pituus|koko|määre|pakollisuus|huomioita|
+|---|---|---|---|---|---|---|
+|avain|kokonaisluku|---|32bt|PK, UQ, Auto|1|Surregaatti|
+
+dbo.posti
+
+|nimi|tyyppi|pituus|koko|määre|pakollisuus|huomioita|
+|---|---|---|---|---|---|---|
+|avain|kokonaisluku|---|32bt|PK, UQ, Auto|1|Surregaatti|
+
+
+dbo.tyyppi
+
+|nimi|tyyppi|pituus|koko|määre|pakollisuus|huomioita|
+|---|---|---|---|---|---|---|
+|avain|kokonaisluku|---|32bt|PK, UQ, Auto|1|Surregaatti|
+|lujuus|---|---|---|---|---|---|
+|selite|---|---|---|---|---|---|
+
+dbo.materiaali
+
+|nimi|tyyppi|pituus|koko|määre|pakollisuus|huomioita|
+|---|---|---|---|---|---|---|
+|avain|kokonaisluku|---|32bt|PK, UQ, Auto|1|Surregaatti|
+
+dbo.tila
+
+|nimi|tyyppi|pituus|koko|määre|pakollisuus|huomioita|
+|---|---|---|---|---|---|---|
+|avain|kokonaisluku|---|32bt|PK, UQ, Auto|1|Surregaatti|
 
 ### Status/Aikataulu/Roadmap
 
