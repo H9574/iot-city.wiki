@@ -303,7 +303,7 @@ Palvelun tuottamiseen tarvittavat "järjestelmätoimittajat" ovat sijoitettuna l
 |YVA0010| The service has to have a public API and API documentation. |  |  |  |  |
 |YVA0011| Installer view of the service web page has to have a function to enable or disable the reading of a device. |  | Web page |  |  |
 |YVA0012| Administrator and installer views of the service web page has to have an option to list all the devices. | Implementation | Web page |  |  |
-|YVA0013|  |  |  |  |
+|YVA0013| Service web page has to have a function to search nearest measurement meters by address. | Implementation | Web page |  | P3 |
 
 
 ### Non-functional requirements
