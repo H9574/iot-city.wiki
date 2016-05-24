@@ -57,8 +57,8 @@ lujuus
 
 |avain|lujuus|selite|
 |---|---|---|
-|---|SN4|---|
-|---|SN8|---|
+|---|SN4|Kevyemmin kuormitetut kohteet, esim. peltoputkitukset, viheralueet ja yksityisteiden liittymärummut|
+|---|SN8|Raskaammin kuormitetut kohteet, esim. liikennealueet, tien- ja kadunrakentaminen.|
 
 tyyppi
 
