@@ -304,6 +304,8 @@ Palvelun tuottamiseen tarvittavat "järjestelmätoimittajat" ovat sijoitettuna l
 |YVA0011| Installer view of the service web page has to have a function to enable or disable the reading of a device. |  | Web page |  |  |
 |YVA0012| Administrator and installer views of the service web page has to have an option to list all the devices. | Implementation | Web page |  |  |
 |YVA0013| Service web page has to have a function to search nearest measurement meters by address. | Implementation | Web page |  | P3 |
+|YVA0014| Installer view of the service web page has to have a function to send work assignments. |  | Web page |  |  |
+|YVA0014| The mobile application has to able to receive and show work assignments. |  | Mobile application |  |  |
 
 
 ### Non-functional requirements
