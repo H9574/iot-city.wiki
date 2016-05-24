@@ -2,7 +2,7 @@
 
 | User | Use case | Version | Link |
 | :-: | :-: | :-: | :-: |
-| official | General overview |  | |
+| official | Get general overview |  | |
 | official | Information on critical failures |  | |
 | official | Send assignment for install and repair |  | |
 | Office installer | Receive work assignments |  | |
