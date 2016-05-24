@@ -90,20 +90,20 @@ dbo.putki
 |avain|kokonaisluku|---|32bt|PK, UQ, Auto|1|Surregaatti|
 |nimi/tunnus|merkkijono|15|---|UQ|1|---|
 |maa_avain|viittaus|3|---|FK|1|---|
-|kaupunki_avain|---|---|---|FK|1|---|
-|postinumero_avain|---|---|---|FK|1|---|
-|sijainti/koordinaatti|---|---|---|UQ|1|---|
-|korkeus|---|---|---|---|1|---|
-|halkaisija|---|---|---|---|1|---|
-|materiaali_avain|---|---|---|FK|1|---|
-|tyyppi_avain|---|---|---|FK|1|---|
-|lujuus_avain|---|---|---|FK|1|---|
-|tila_avain|---|---|---|FK|1|---|
-|virtausnopeus|---|---|---|---|1|---|
-|vedenpinta|---|---|---|---|1|---|
-|lämpötila|---|---|---|---|1|---|
-|happamuus|---|---|---|1|---|---|
-|paine|---|---|---|---|1|---|
+|kaupunki_avain|viittaus|---|---|FK|1|---|
+|postinumero_avain|viittaus|---|---|FK|1|---|
+|sijainti/koordinaatti|merkkijono|---|---|UQ|1|---|
+|korkeus|merkkijono|---|---|---|1|---|
+|halkaisija|merkkijono|---|---|---|1|---|
+|materiaali_avain|viittaus|---|---|FK|1|---|
+|tyyppi_avain|viittaus|---|---|FK|1|---|
+|lujuus_avain|viittaus|---|---|FK|1|---|
+|tila_avain|viittaus|---|---|FK|1|---|
+|virtausnopeus|merkkijono|---|---|---|1|---|
+|vedenpinta|merkkijono|---|---|---|1|---|
+|lämpötila|merkkijono|---|---|---|1|---|
+|happamuus|merkkijono|---|---|---|1|---|
+|paine|merkkijono|---|---|---|1|---|
 
 dbo.lujuus
 
