@@ -85,12 +85,14 @@ Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 ###Taulut ja käsitemalli
 
 lujuus
+
 |avain|lujuus|selite|
 |---|---|---|
 |---|SN4|---|
 |---|SN8|---|
 
 tyyppi
+
 |avain|lyhenne|tyyppi|selite|
 |---|---|---|---|---|
 |---|---|suora|---|
@@ -99,6 +101,7 @@ tyyppi
 |---|---|kulmayhde|---|
 
 materiaali
+
 |avain|lyhenne|materiaali|materiaali_soveltuvuus_avain|
 |---|---|---|---|
 |---|Cu|kupari|kv, l, j, pi|
@@ -113,6 +116,7 @@ materiaali
 |---|vr|valurauta|jv, sv|
 
 materiaali_soveltuvuus
+
 |avain|lyhenne|soveltuvuus|selite|
 |---|---|---|---|---|
 |---|kv|Käyttövesi|---|
