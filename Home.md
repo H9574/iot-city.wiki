@@ -15,8 +15,9 @@
 
 ##Newsfeed
 
-| Item | Signed by | Date | 
-|:----:|:----:|:-----:|:-----:|
-|New home page for IoTitude has been established! More  coming soon| Lauri | 26.5.2016 |
+| Item | Date | 
+|:----:|:----:|:-----:|
+|Usecases added| 24.5.2016 |
+|New home page for IoTitude has been established! More  coming soon| 23.5.2016 |
 
 [Old messages here]()
