@@ -4,7 +4,9 @@ As an official I want to be able to get the general overview in order to make in
 
 ## Diagram
 
-Add later
+![](https://www.lucidchart.com/publicSegments/view/49940f96-6c99-42ff-b8f8-abcae8f5821b/image.png)
+
+Actor: official
 
 ## Author Ruben Laube-Pohto
 
