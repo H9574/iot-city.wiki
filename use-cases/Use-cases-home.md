@@ -9,7 +9,7 @@
 | Office installer | Receive work assignments |  | |
 | Office installer | Update and configure measurement meters |  | |
 | Office installer | Get detailed overview |  |  |
-| Field installer | Receive work assignments from office installer |  | [link](Receive-work-assignments-from-office-installer.md) |
+| Field installer | Receive work assignments from office installer |  | [link](Receive-work-assignments-from-office-installer) |
 | Field installer | Enable the meter after installation |  | [link](use-cases/Enable-the-meter-after-installation.md) |
 | Field installer  | Verify the installation |  | [link](use-cases/Verify-the-installation.md) |
 | Service administrator | Get detailed overview |  | [link](use-cases/Get-detailed-overview.md) |
