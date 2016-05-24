@@ -18,13 +18,13 @@ Public
 ## Table of Contents
 
 <!-- ToC is not complete -Ruben -->
-[Introduction]()  
+[Introduction](#introduction)  
 [Identified stakeholders and customers to the service/software]()  
 [Stakeholders map from the personas viewpoints]()  
 [General Customer Journey]()  
 [Service Domain areas]()  
 [Business Model Canvas of the service for the public service client]()  
-[Risks]()  
+[Risks](#risks)  
 
 ## Introduction
 
