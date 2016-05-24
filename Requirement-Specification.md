@@ -23,7 +23,7 @@ This document contains all required info for the execution of the IoT Challenge.
 IoT Challenge is given to the Challenge Factory 2016 team and is carried out in summer 2016.
 You can read more about Challenge Factory [here](https://github.com/JAMK-IT/challenge_factory_2016/wiki).
 
-Goal of this Challenge is to gather interested students and organizations together. By solving problems and building systems we get to know what is happening in the wolrd of IoT services.
+<a href="url"><img src="http://student.labranet.jamk.fi/~H9142/cf2016/IoTinity_logos/IoTitude_icon.png" align="left" height="64" width="64" ></a>Goal of this Challenge is to gather interested students and organizations together. By solving problems and building systems we get to know what is happening in the wolrd of IoT services.
 
 ###Short product description and customer profile
 
