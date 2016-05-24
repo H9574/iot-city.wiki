@@ -3,8 +3,9 @@
 As an office installer I want to be able to receive work assignments in order to pass tasks to the field installer.
 
 ## Diagram
+![](https://www.lucidchart.com/publicSegments/view/b2914dcf-b475-4f8e-b2e1-765fc25837ff/image.png)
 
-Add later.
+Actor: office installer
 
 ## Author Ruben Laube-Pohto
 
