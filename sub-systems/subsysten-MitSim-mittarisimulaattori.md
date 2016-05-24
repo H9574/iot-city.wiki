@@ -48,13 +48,21 @@ Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 
 |nimi|maa|kaupunki|postinumero|sijainti/koordinaatti|korkeus merenpinnasta|
 |---|---|---|---|---|---|
+|---|---|---|---|---|m|
+
 
 |halkaisija|materiaali|tyyppi|lujuus|tila|
 |---|---|---|---|---|
-|m|---|suora|SN4|on|
-|---|---|haarayhde|SN8|off|
-|---|---|---|kaksoishaara|not responding|
-|---|---|---|kulmayhde|---|
+|m|Cu|suora|SN4|on|
+|---|rst|haarayhde|SN8|off|
+|---|mp|kaksoishaara|---|not responding|
+|---|mkmp|kulmayhde|---|---|
+|---|PEH|---|---|---|
+|---|PEM|---|---|---|
+|---|PEX|---|---|---|
+|---|PP|---|---|---|
+|---|PVC|---|---|---|
+|---|vr|---|---|---|
 
 |virtausnopeus|vedenpinta|lämpötila|happamuus|paine|
 |---|---|---|---|---|
