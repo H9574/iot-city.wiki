@@ -115,15 +115,15 @@ materiaali
 
 materiaali_soveltuvuus
 
-|avain|lyhenne|soveltuvuus|selite|
-|---|---|---|---|---|
-|---|kv|Käyttövesi|---|
-|---|l|Lämmitys|---|
-|---|j|Jäähdytys|---|
-|---|pi|Paineilma|---|
-|---|jv|Jätevesi|---|
-|---|sv|Sadevesi|---|
-|---|h|Höyry|---|
+|avain|lyhenne|soveltuvuus|
+|---|---|---|---|
+|---|kv|Käyttövesi|
+|---|l|Lämmitys|
+|---|j|Jäähdytys|
+|---|pi|Paineilma|
+|---|jv|Jätevesi|
+|---|sv|Sadevesi|
+|---|h|Höyry|
 
 ### Attribuuttimäärittely
 dbo.putki
