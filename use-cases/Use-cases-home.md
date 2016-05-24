@@ -3,7 +3,7 @@
 | User | Use case | Version | Link |
 | :-: | :-: | :-: | :-: |
 | official | Get general overview |  | [link](Get-general-overview) |
-| official | Information on critical failures |  | |
+| official | Get information on critical failures |  | [link](Get-information-on-critical-failures) |
 | official | Send assignment for install and repair |  | |
 | Office installer | Receive work assignments |  | |
 | Office installer | Update and configure measurement meters |  | |
