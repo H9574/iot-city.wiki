@@ -84,6 +84,45 @@ Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 ## Tietokanta arkkitehtuuri
 ###Taulut ja käsitemalli
 
+lujuus
+|avain|lujuus|selite|
+|---|---|---|
+|---|SN4|---|
+|---|SN8|---|
+
+tyyppi
+|avain|lyhenne|tyyppi|selite|
+|---|---|---|---|---|
+|---|---|suora|---|
+|---|---|haarayhde|---|
+|---|---|kaksoishaara|---|
+|---|---|kulmayhde|---|
+
+materiaali
+|avain|lyhenne|materiaali|materiaali_soveltuvuus_avain|
+|---|---|---|---|
+|---|Cu|kupari|kv, l, j, pi|
+|---|rst|ruostumaton teräs|kv, jv, sv, l, j, pi, h|
+|---|mp|mustaputki eli teräsputki|kv, jv, sv, l, j, pi, h|
+|---|mkmp|komposiitti eli monikerrosmuoviputki|kv, l, j|
+|---|PEH|kova eli korkeatiheyksinen polyeteeni|kv, jv, sv|
+|---|PEM|matalatiheyksinen polyeteeni|kv, jv, sv|
+|---|PEX|ristisiloitettu polyeteeni|kv, l, j|
+|---|PP|polypropeeni|kv, j, sv|
+|---|PVC|polyvinyylikloridi|jv, sv|
+|---|vr|valurauta|jv, sv|
+
+materiaali_soveltuvuus
+|avain|lyhenne|soveltuvuus|selite|
+|---|---|---|---|---|
+|---|kv|Käyttövesi|---|
+|---|l|Lämmitys|---|
+|---|j|Jäähdytys|---|
+|---|pi|Paineilma|---|
+|---|jv|Jätevesi|---|
+|---|sv|Sadevesi|---|
+|---|h|Höyry|---|
+
 ### Attribuuttimäärittely
 dbo.putki
 
