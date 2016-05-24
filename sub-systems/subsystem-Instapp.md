@@ -1,15 +1,15 @@
-# INSTAPP-applikaatio
+# INSTAPP mobile application
 
 * Ominaisuuden vastuuhenkilö: Marko Rintamäki
 * Status Hyväksytty
 
-### Kuvaus
+## Description
 
 
 
 Inistapp-aplikaatiolla [asentaja 2](profiilikuvaukset) ilmoittaa IOTCity-palvelulle, että mittari on asennettu ja on valimiina luettavaksi
 
-### Käyttötapaukset (Use Cases)
+## Use Cases
 
 Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä tai pohjana niille.
 
@@ -17,7 +17,7 @@ Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 * [Use Case 2](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/pohja-kayttotapauskuvaus.md)
 
 
-### Alustavat käyttäjätarinat (User Storys)
+## User Stories
 
 * Asentajana haluan, että voin aktivoida mittarin puhelin aplikaatiolla
 * Asentajana haluan, että näen asennettavat mittarit luettelona puhelimen ruudulla
@@ -25,37 +25,35 @@ Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 * Asentajana haluan, että voi tarvittaessa deaktivoida mittauspaikan
 * Asentajan haluan, että voin korvata mittarin mittapaikalla
 
-### Käyttöliittymänäkymä/mock
+## View Mockup
 
 ![](https://openclipart.org/image/300px/svg_to_png/233833/1449718360.png&disposition=attachment)
 
 
-### Ominaisuuteen liittyvät toiminnalliset vaatimukset
+## Functional Requirements
 
 * Mittarilla on kiinteä MAC
 * Asentajalla on henkilökohtainen tunnus, jonka perusteella asennes voidaan hyväksyä
-* Asennus 
+* Asennus
 
-### Ominaisuuteen liittävät ei-toiminnalliset vaatimukset
+## Non-Functional Requirements
 
 * Uuden mittauspisteen aktivointi saa kestää < 1 min
 * Mittauspisteen purku saa kestää max 1 min
 
-### Ominaisuuteen liittyvät rajaukset
+## Definitions
 
 * Tervehdysviestin muodon on noudatettava standardia ZZZ123.1
 
 
-### Testauksessa huomioitavaa:
+## Testing Notes
 
 * Käyttäjäpalaute on otettava huomioon mahdollisimman aikaisessa vaiheessa
-* 
+*
 
 
-### Status/Aikataulu/Roadmap
+## Status and Roadmap
 
 | Status | |
 |:----:|:----:|
 | Hyväksytty/ Hylätty | - |
-
-
