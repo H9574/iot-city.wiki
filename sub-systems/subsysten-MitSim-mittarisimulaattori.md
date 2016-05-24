@@ -90,65 +90,77 @@ dbo.putki
 |avain|kokonaisluku|---|32bt|PK, UQ, Auto|1|Surregaatti|
 |nimi/tunnus|merkkijono|15|---|UQ|1|---|
 |maa_avain|viittaus|3|---|FK|1|---|
-|kaupunki_avain|---|---|---|---|---|---|
-|postinumero_avain|---|---|---|---|---|---|
-|sijainti/koordinaatti|---|---|---|---|---|---|
-|korkeus|---|---|---|---|---|---|
-|halkaisija|---|---|---|---|---|---|
-|materiaali_avain|---|---|---|---|---|---|
-|tyyppi_avain|---|---|---|---|---|---|
-|lujuus_avain|---|---|---|---|---|---|
-|tila_avain|---|---|---|---|---|---|
-|virtausnopeus|---|---|---|---|---|---|
-|vedenpinta|---|---|---|---|---|---|
-|lämpötila|---|---|---|---|---|---|
-|happamuus|---|---|---|---|---|---|
-|paine|---|---|---|---|---|---|
+|kaupunki_avain|---|---|---|FK|1|---|
+|postinumero_avain|---|---|---|FK|1|---|
+|sijainti/koordinaatti|---|---|---|UQ|1|---|
+|korkeus|---|---|---|---|1|---|
+|halkaisija|---|---|---|---|1|---|
+|materiaali_avain|---|---|---|FK|1|---|
+|tyyppi_avain|---|---|---|FK|1|---|
+|lujuus_avain|---|---|---|FK|1|---|
+|tila_avain|---|---|---|FK|1|---|
+|virtausnopeus|---|---|---|---|1|---|
+|vedenpinta|---|---|---|---|1|---|
+|lämpötila|---|---|---|---|1|---|
+|happamuus|---|---|---|1|---|---|
+|paine|---|---|---|---|1|---|
 
 dbo.lujuus
 
 |nimi|tyyppi|pituus|koko|määre|pakollisuus|huomioita|
 |---|---|---|---|---|---|---|
 |avain|kokonaisluku|---|32bt|PK, UQ, Auto|1|Surregaatti|
+|lujuus|---|---|---|---|1|---|
+|selite|---|---|---|---|0|---|
 
 dbo.maa
 
 |nimi|tyyppi|pituus|koko|määre|pakollisuus|huomioita|
 |---|---|---|---|---|---|---|
 |avain|kokonaisluku|---|32bt|PK, UQ, Auto|1|Surregaatti|
+|lyhenne|---|---|---|---|1|---|
+|maa|---|---|---|---|1|---|
 
 dbo.kaupunki
 
 |nimi|tyyppi|pituus|koko|määre|pakollisuus|huomioita|
 |---|---|---|---|---|---|---|
 |avain|kokonaisluku|---|32bt|PK, UQ, Auto|1|Surregaatti|
+|lyhenne|---|---|---|---|1|---|
+|kaupunki|---|---|---|---|1|---|
 
 dbo.posti
 
 |nimi|tyyppi|pituus|koko|määre|pakollisuus|huomioita|
 |---|---|---|---|---|---|---|
 |avain|kokonaisluku|---|32bt|PK, UQ, Auto|1|Surregaatti|
-
+|postinumero|---|---|---|---|1|---|
 
 dbo.tyyppi
 
 |nimi|tyyppi|pituus|koko|määre|pakollisuus|huomioita|
 |---|---|---|---|---|---|---|
 |avain|kokonaisluku|---|32bt|PK, UQ, Auto|1|Surregaatti|
-|lujuus|---|---|---|---|---|---|
-|selite|---|---|---|---|---|---|
+|tyyppi|---|---|---|---|1|---|
+|selite|---|---|---|---|0|---|
 
 dbo.materiaali
 
 |nimi|tyyppi|pituus|koko|määre|pakollisuus|huomioita|
 |---|---|---|---|---|---|---|
 |avain|kokonaisluku|---|32bt|PK, UQ, Auto|1|Surregaatti|
+|lyhenne|---|---|---|---|1|---|
+|materiaali|---|---|---|---|1|---|
+|selite|---|---|---|---|0|---|
 
 dbo.tila
 
 |nimi|tyyppi|pituus|koko|määre|pakollisuus|huomioita|
 |---|---|---|---|---|---|---|
 |avain|kokonaisluku|---|32bt|PK, UQ, Auto|1|Surregaatti|
+|lyhenne|---|---|---|---|1|---|
+|tila|---|---|---|---|1|---|
+|selite|---|---|---|---|0|---|
 
 ### Status/Aikataulu/Roadmap
 
