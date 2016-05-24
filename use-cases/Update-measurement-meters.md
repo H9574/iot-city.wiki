@@ -4,7 +4,7 @@ As an office installer I want to be able to update measurement meters remotely i
 
 ## Diagram
 
-![](https://www.lucidchart.com/publicSegments/view/c87c2035-f143-41a6-90fd-62ff6e73c10b/image.png)
+![](https://www.lucidchart.com/publicSegments/view/56e80e91-bb83-4fbf-8022-55a86ca05cb7/image.png)
 
 Actor: Office installer
 
