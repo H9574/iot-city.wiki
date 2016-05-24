@@ -4,7 +4,9 @@ As a field installer I need to be able to receive work assignments from the offi
 
 ## Diagram
 
-Add later.
+![](https://www.lucidchart.com/publicSegments/view/dd378ebd-7792-4921-a40d-9197adb4f823/image.png)
+
+Actor: field installer
 
 ## Author Ruben Laube-Pohto
 
