@@ -44,7 +44,10 @@ This is data structure of one measurement sample from one selected meter point.
 
 ## Tietokanta arkkitehtuuri
 ###Taulut ja käsitemalli
-[Graafinen hahmotelma](https://www.lucidchart.com/invitations/accept/75b24cc3-74a1-470f-a0b2-0efbe278b4fe)
+[lucidchart](https://www.lucidchart.com/invitations/accept/75b24cc3-74a1-470f-a0b2-0efbe278b4fe)
+
+
+
 tila
 
 |avain|lyhenne|tila|
