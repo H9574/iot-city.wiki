@@ -106,26 +106,27 @@ dbo.putki
 
 |nimi|tyyppi|pituus|koko|määre|pakollisuus|huomioita|
 |---|---|---|---|---|---|---|
-|avain|kokonaisluku|---|32bt|PK, UQ, Auto|1|Surregaatti|
-|nimi/tunnus|merkkijono|15|---|UQ|1|---|
-|maa_avain|viittaus|5|---|FK|1|---|
-|kaupunki_avain|viittaus|5|---|FK|1|---|
-|postinumero|merkkijono|10|---|---|1|---|
-|sijainti/koordinaatti|merkkijono|50|---|UQ|1|---|
-|korkeus|merkkijono|10|---|---|1|---|
-|halkaisija|merkkijono|10|---|---|1|---|
-|materiaali_avain|viittaus|4|---|FK|1|---|
-|tyyppi_avain|viittaus|2|---|FK|1|---|
-|lujuus_avain|viittaus|5|---|FK|1|---|
-|tila_avain|viittaus|1|---|FK|1|---|
-|virta|merkkijono|10|---|---|1|---|
-|virtausnopeus|merkkijono|10|---|---|1|---|
-|vedenpinta|merkkijono|10|---|---|1|---|
-|lämpötila|merkkijono|10|---|---|1|---|
-|sähkönjohtavuus|merkkijono|10|---|---|1|---|
-|paine|merkkijono|15|---|---|1|---|
+|id|integer|---|32bt|PK, UQ, Auto|1|Surregaatti|
+|id|nvarchar|15|---|UQ|1|---|
+|country_key|viittaus|5|---|FK|1|---|
+|city_key|viittaus|5|---|FK|1|---|
+|postalcode|nvarchar|10|---|---|1|---|
+|location|nvarchar|50|---|UQ|1|---|
+|elevation_sea|nvarchar|10|---|---|1|---|
+|diameter|nvarchar|10|---|---|1|---|
+|material_key|viittaus|4|---|FK|1|---|
+|shape_key|viittaus|2|---|FK|1|---|
+|durability_key|viittaus|5|---|FK|1|---|
+|status_key|viittaus|1|---|FK|1|---|
+|energy|nvarchar|10|---|---|1|---|
+|flowrate|nvarchar|10|---|---|0|---|
+|surface|nvarchar|10|---|---|0|---|
+|temperature|nvarchar|10|---|---|0|---|
+|electrical_conductivity|nvarchar|10|---|---|0|---|
+|pressure|nvarchar|15|---|---|0|---|
+|time|timestamp|---|---|---|1|---|
 
-dbo.lujuus
+dbo.durability
 
 |nimi|tyyppi|pituus|koko|määre|pakollisuus|huomioita|
 |---|---|---|---|---|---|---|
