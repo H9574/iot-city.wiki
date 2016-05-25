@@ -76,30 +76,30 @@ tyyppi
 
 material
 
-|id|short|material|aptitude_id|
-|---|---|---|---|
-|---|Cu|kupari|kv, l, j, pi|
-|---|rst|ruostumaton teräs|kv, jv, sv, l, j, pi, h|
-|---|mp|mustaputki eli teräsputki|kv, jv, sv, l, j, pi, h|
-|---|mkmp|komposiitti eli monikerrosmuoviputki|kv, l, j|
-|---|PEH|kova eli korkeatiheyksinen polyeteeni|kv, jv, sv|
-|---|PEM|matalatiheyksinen polyeteeni|kv, jv, sv|
-|---|PEX|ristisiloitettu polyeteeni|kv, l, j|
-|---|PP|polypropeeni|kv, j, sv|
-|---|PVC|polyvinyylikloridi|jv, sv|
-|---|vr|valurauta|jv, sv|
+|id|material|aptitude_id|
+|---|---|---|
+|Cu|kupari|kv, l, j, pi|
+|rst|ruostumaton teräs|kv, jv, sv, l, j, pi, h|
+|mp|mustaputki eli teräsputki|kv, jv, sv, l, j, pi, h|
+|mkmp|komposiitti eli monikerrosmuoviputki|kv, l, j|
+|PEH|kova eli korkeatiheyksinen polyeteeni|kv, jv, sv|
+|PEM|matalatiheyksinen polyeteeni|kv, jv, sv|
+|PEX|ristisiloitettu polyeteeni|kv, l, j|
+|PP|polypropeeni|kv, j, sv|
+|PVC|polyvinyylikloridi|jv, sv|
+|vr|valurauta|jv, sv|
 
 aptitude
 
-|id|short|aptitude|
-|---|---|---|---|
-|---|w|water-Käyttövesi|
-|---|h|heating-Lämmitys|
-|---|c|cooling-Jäähdytys|
-|---|ca|compressed air-Paineilma|
-|---|sg|sewage-Jätevesi|
-|---|r|rainwater-Sadevesi|
-|---|st|steam-Höyry|
+|id|aptitude|
+|---|---|---|
+|w|water-Käyttövesi|
+|h|heating-Lämmitys|
+|c|cooling-Jäähdytys|
+|ca|compressed air-Paineilma|
+|sg|sewage-Jätevesi|
+|r|rainwater-Sadevesi|
+|st|steam-Höyry|
 
 ### Attribuuttimäärittely
 dbo.pipe
