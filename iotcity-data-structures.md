@@ -121,7 +121,7 @@ dbo.putki
 |virtausnopeus|merkkijono|10|---|---|1|---|
 |vedenpinta|merkkijono|10|---|---|1|---|
 |lämpötila|merkkijono|10|---|---|1|---|
-|happamuus|merkkijono|10|---|---|1|---|
+|sähkönjohtavuus|merkkijono|10|---|---|1|---|
 |paine|merkkijono|15|---|---|1|---|
 
 dbo.lujuus
