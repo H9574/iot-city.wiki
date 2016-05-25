@@ -1,4 +1,4 @@
-# Get general overview
+# Get information on critical failures
 
 As an official I want to be able to get information on critical failures in order to be able to react quickly.
 
