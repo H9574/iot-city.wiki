@@ -118,6 +118,7 @@ dbo.putki
 |tyyppi_avain|viittaus|2|---|FK|1|---|
 |lujuus_avain|viittaus|5|---|FK|1|---|
 |tila_avain|viittaus|1|---|FK|1|---|
+|virta|merkkijono|10|---|---|1|---|
 |virtausnopeus|merkkijono|10|---|---|1|---|
 |vedenpinta|merkkijono|10|---|---|1|---|
 |lämpötila|merkkijono|10|---|---|1|---|
