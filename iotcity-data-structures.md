@@ -48,6 +48,8 @@ This is data structure of one measurement sample from one selected meter point.
 
 ![Database](https://raw.githubusercontent.com/JAMK-IT/iot-city/master/PipelineDatabase.PNG)
 
+[Database](https://raw.githubusercontent.com/JAMK-IT/iot-city/master/PipelineDatabase.PNG)
+
 tila
 
 |avain|lyhenne|tila|
