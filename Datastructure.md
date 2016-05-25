@@ -50,17 +50,17 @@ This is data structure of one measurement sample from one selected meter point.
 
 [Database](https://raw.githubusercontent.com/JAMK-IT/iot-city/master/PipelineDatabase.PNG)
 
-tila
+status
 
-|avain|lyhenne|tila|
-|---|---|---|
-|---|1|on|
-|---|0|off|
-|---|2|unknown|
+|id|short|status|explanation|
+|---|---|---|---|
+|---|1|on||
+|---|0|off||
+|---|2|unknown||
 
-lujuus
+durability
 
-|avain|lujuus|selite|
+|id|class|explanation|
 |---|---|---|
 |---|SN4|Kevyemmin kuormitetut kohteet, esim. peltoputkitukset, viheralueet ja yksityisteiden liittymärummut|
 |---|SN8|Raskaammin kuormitetut kohteet, esim. liikennealueet, tien- ja kadunrakentaminen.|
@@ -74,9 +74,9 @@ tyyppi
 |---|kh|kaksoishaara|jakaantuu kolmeen suuntaan x-maisesti|
 |---|ky|kulmayhde|mutka|
 
-materiaali
+material
 
-|avain|lyhenne|materiaali|materiaali_soveltuvuus_avain|
+|id|short|material|aptitude_id|
 |---|---|---|---|
 |---|Cu|kupari|kv, l, j, pi|
 |---|rst|ruostumaton teräs|kv, jv, sv, l, j, pi, h|
@@ -89,92 +89,75 @@ materiaali
 |---|PVC|polyvinyylikloridi|jv, sv|
 |---|vr|valurauta|jv, sv|
 
-materiaali_soveltuvuus
+aptitude
 
-|avain|lyhenne|soveltuvuus|
+|id|short|aptitude|
 |---|---|---|---|
-|---|kv|Käyttövesi|
-|---|l|Lämmitys|
-|---|j|Jäähdytys|
-|---|pi|Paineilma|
-|---|jv|Jätevesi|
-|---|sv|Sadevesi|
-|---|h|Höyry|
+|---|w|water-Käyttövesi|
+|---|h|heating-Lämmitys|
+|---|c|cooling-Jäähdytys|
+|---|ca|compressed air-Paineilma|
+|---|sg|sewage-Jätevesi|
+|---|r|rainwater-Sadevesi|
+|---|st|steam-Höyry|
 
 ### Attribuuttimäärittely
-dbo.putki
+dbo.pipe
 
-|nimi|tyyppi|pituus|koko|määre|pakollisuus|huomioita|
+|name|type|long|size|adjunct|mandatory|remark|
 |---|---|---|---|---|---|---|
-|id|integer|---|32bt|PK, UQ, Auto|1|Surregaatti|
-|id|nvarchar|15|---|UQ|1|---|
-|country_key|viittaus|5|---|FK|1|---|
-|city_key|viittaus|5|---|FK|1|---|
-|postalcode|nvarchar|10|---|---|1|---|
-|location|nvarchar|50|---|UQ|1|---|
-|elevation_sea|nvarchar|10|---|---|1|---|
-|diameter|nvarchar|10|---|---|1|---|
-|material_key|viittaus|4|---|FK|1|---|
-|shape_key|viittaus|2|---|FK|1|---|
-|durability_key|viittaus|5|---|FK|1|---|
-|status_key|viittaus|1|---|FK|1|---|
-|energy|nvarchar|10|---|---|1|---|
-|flowrate|nvarchar|10|---|---|0|---|
-|surface|nvarchar|10|---|---|0|---|
-|temperature|nvarchar|10|---|---|0|---|
-|electrical_conductivity|nvarchar|10|---|---|0|---|
-|pressure|nvarchar|15|---|---|0|---|
+|id|uuid|---|---|PK, UQ, Auto|1|Surregaatti|
+|country_id|uuid|5|---|FK|1|---|
+|city_id|uuid|5|---|FK|1|---|
+|postalcode|text|10|---|---|1|---|
+|location|text|50|---|UQ|1|---|
+|elevation_sea|text|10|---|---|1|---|
+|diameter|text|10|---|---|1|---|
+|material_id|uuid|4|---|FK|1|---|
+|durability_id|uuid|5|---|FK|1|---|
+|status_id|uuid|1|---|FK|1|---|
+|energy|text|10|---|---|1|---|
+|flowrate|text|10|---|---|0|---|
+|surface|text|10|---|---|0|---|
+|temperature|text|10|---|---|0|---|
+|electrical_conductivity|text|10|---|---|0|---|
+|pressure|text|15|---|---|0|---|
 |time|timestamp|---|---|---|1|---|
 
 dbo.durability
 
-|nimi|tyyppi|pituus|koko|määre|pakollisuus|huomioita|
+|name|type|long|size|adjunct|mandatory|remark|
 |---|---|---|---|---|---|---|
-|avain|kokonaisluku|---|32bt|PK, UQ, Auto|1|Surregaatti|
-|lyhenne|merkkijono|5|---|---|1|---|
-|lujuus|merkkijono|30|---|---|1|---|
-|selite|merkkijono|100|---|---|0|---|
+|id|uuid|---|---|PK, UQ, Auto|1|Surregaatti|
+|duarability|text|30|---|---|1|---|
+|explanation|text|100|---|---|0|---|
 
-dbo.maa
+dbo.country
 
-|nimi|tyyppi|pituus|koko|määre|pakollisuus|huomioita|
+|name|type|long|size|adjunct|mandatory|remark|
 |---|---|---|---|---|---|---|
-|avain|kokonaisluku|---|32bt|PK, UQ, Auto|1|Surregaatti|
-|lyhenne|merkkijono|5|---|---|1|---|
-|maa|merkkijono|40|---|---|1|---|
+|id|uuid|---|---|PK, UQ, Auto|1|Surregaatti|
+|country|text|40|---|---|1|---|
 
-dbo.kaupunki
+dbo.city
 
-|nimi|tyyppi|pituus|koko|määre|pakollisuus|huomioita|
+|name|type|long|size|adjunct|mandatory|remark|
 |---|---|---|---|---|---|---|
-|avain|kokonaisluku|---|32bt|PK, UQ, Auto|1|Surregaatti|
-|lyhenne|merkkijono|5|---|---|1|---|
-|kaupunki|merkkijono|50|---|---|1|---|
+|id|uuid|---|32bt|PK, UQ, Auto|1|Surregaatti|
+|city|text|50|---|---|1|---|
 
-dbo.tyyppi
+dbo.material
 
-|nimi|tyyppi|pituus|koko|määre|pakollisuus|huomioita|
+|name|type|long|size|adjunct|mandatory|remark|
 |---|---|---|---|---|---|---|
-|avain|kokonaisluku|---|32bt|PK, UQ, Auto|1|Surregaatti|
-|lyhenne|merkkijono|2|---|---|1|---|
-|tyyppi|merkkijono|30|---|---|1|---|
-|selite|merkkijono|100|---|---|0|---|
+|id|uuid|---|---|PK, UQ, Auto|1|Surregaatti|
+|material|text|50|---|---|1|---|
+|aptitude_id|uuid|---|---|FK|0|---|
 
-dbo.materiaali
+dbo.status
 
-|nimi|tyyppi|pituus|koko|määre|pakollisuus|huomioita|
+|name|type|long|size|adjunct|mandatory|remark|
 |---|---|---|---|---|---|---|
-|avain|kokonaisluku|---|32bt|PK, UQ, Auto|1|Surregaatti|
-|lyhenne|merkkijono|5|---|---|1|---|
-|materiaali|merkkijono|50|---|---|1|---|
-|selite|merkkijono|100|---|---|0|---|
-|soveltuvuus_avain|viite|100|---|FK|0|---|
-
-dbo.tila
-
-|nimi|tyyppi|pituus|koko|määre|pakollisuus|huomioita|
-|---|---|---|---|---|---|---|
-|avain|kokonaisluku|---|32bt|PK, UQ, Auto|1|Surregaatti|
-|lyhenne|merkkijono|1|---|---|1|---|
-|tila|merkkijono|15|---|---|1|---|
-|selite|merkkijono|100|---|---|0|---|
+|id|uuid|---|32bt|PK, UQ, Auto|1|Surregaatti|
+|status|text|15|---|---|1|---|
+|explanation|text|100|---|---|0|---|
