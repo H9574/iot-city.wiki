@@ -25,6 +25,7 @@ Public
 [Service Domain areas](#service-domain-areas)  
 [Business Model Canvas of the service for the public service client](#business-model-canvas-of-the-service-for-the-public-service-client)  
 [Risks](#risks)  
+[Requirements](#requirements)  
 
 ## Introduction
 
@@ -282,7 +283,7 @@ Palvelun tuottamiseen tarvittavat "järjestelmätoimittajat" ovat sijoitettuna l
 | P2 | 50 / 60 |
 | P3 | Not very likely |
 
-## Yleiset vaatimukset 
+## Requirements
 
 
 ### Functional requirements
