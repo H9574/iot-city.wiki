@@ -46,7 +46,7 @@ This is data structure of one measurement sample from one selected meter point.
 ###Taulut ja käsitemalli
 [lucidchart](https://www.lucidchart.com/invitations/accept/75b24cc3-74a1-470f-a0b2-0efbe278b4fe)
 
-
+![Database](https://raw.githubusercontent.com/JAMK-IT/iot-city/master/PipelineDatabase.PNG)
 
 tila
 
