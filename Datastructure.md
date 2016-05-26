@@ -76,7 +76,7 @@ tyyppi
 
 kaatokulmat jätevedelle
 
-|avain|putken halkaisija|tyyppi|
+|avain|putken halkaisija|kulma|
 |---|---|---|---|
 |---|200mm|7%|
 |---|250mm|6%|
