@@ -74,6 +74,20 @@ tyyppi
 |---|kh|kaksoishaara|jakaantuu kolmeen suuntaan x-maisesti|
 |---|ky|kulmayhde|mutka|
 
+kaatokulmat jätevedelle
+
+|avain|putken halkaisija|tyyppi|
+|---|---|---|---|
+|---|200mm|7%|
+|---|250mm|6%|
+|---|300mm|5%|
+|---|400mm|3,5%|
+|---|500mm|3%|
+|---|600mm|2,5%|
+|---|700-800mm|2%|
+|---|1000mm|1,5%|
+|---|1200mm|1%|
+
 material
 
 |id|material|aptitude_id|
