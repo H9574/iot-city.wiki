@@ -27,9 +27,10 @@ Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 
 ## Alustavat käyttäjätarinat (User Storys)
 
-* Simulaattorin käyttäjän haluan, että voin luoda useita mittapaikkoja
+* Simulaattorin käyttäjänä haluan, että voin luoda useita mittapaikkoja
 * Ylläpitäjänä haluan, että simulaattorin tuottama liikenne voidaan erottaa normaaleista mittapaikoista
 * Testaajana haluan, että voin käyttää City Skylines-pelimoottoria generoimaan mittausdataa
+* Ostajana haluan nähdä realistista veden virtausta simulaattorissa ja datassa
 
 ## Karkea arkkitehtuuri
 
