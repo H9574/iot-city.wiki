@@ -102,6 +102,8 @@ aptitude
 |st|steam-Höyry|
 
 ### Attribuuttimäärittely
+Apache Cassandra does not perform any checks on writes, so constraints are not possible right away with Cassandra.
+
 dbo.pipe
 
 |name|type|long|size|adjunct|mandatory|remark|
