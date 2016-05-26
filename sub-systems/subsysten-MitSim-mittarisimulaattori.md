@@ -30,7 +30,7 @@ Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 * Simulaattorin käyttäjänä haluan, että voin luoda useita mittapaikkoja
 * Ylläpitäjänä haluan, että simulaattorin tuottama liikenne voidaan erottaa normaaleista mittapaikoista
 * Testaajana haluan, että voin käyttää City Skylines-pelimoottoria generoimaan mittausdataa
-* Ostajana haluan nähdä realistista veden virtausta simulaattorissa ja datassa
+* Ostajana haluan nähdä realistista veden virtausta simulaattorissa ja datassa kun arvoja muutetaan sateella, vuodenajalla tai arvoilla
 
 ## Karkea arkkitehtuuri
 
