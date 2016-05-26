@@ -43,9 +43,6 @@ Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 |tarvittavat tiedot:|
 |---|
 |nimi|
-|maa|
-|kaupunki|
-|postinumero|
 |sijainti/koordinaatti|
 |korkeus merenpinnasta|
 |halkaisija|
@@ -53,10 +50,11 @@ Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 |tyyppi|
 |lujuus|
 |tila|
+|virta|
 |virtausnopeus|
 |vedenpinta|
 |lämpötila|
-|happamuus|
+|sähkönjohtavuus|
 |paine|
 
 + Jokaisella simuloidulla mittapaikalla on itsenäinen IP-osoite
