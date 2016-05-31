@@ -62,32 +62,23 @@ durability
 
 |id|explanation|
 |---|---|
-|SN4|Kevyemmin kuormitetut kohteet, esim. peltoputkitukset, viheralueet ja yksityisteiden liittymärummut|
-|SN8|Raskaammin kuormitetut kohteet, esim. liikennealueet, tien- ja kadunrakentaminen.|
-|SN16|Raskaammin kuormitetut kohteet, esim. liikennealueet, tien- ja kadunrakentaminen.|
+|SN4|Lightly burdened area, example park, private area and field.|
+|SN8|Heavily burdened area, example traffic area and street construction.|
+|SN16|Heaviest burdened area, example factories.|
 
-tyyppi
 
-|avain|lyhenne|tyyppi|selite|
-|---|---|---|---|---|
-|---|s|suora|suora putki|
-|---|hy|haarayhde|Jakaantuu kahteen suuntaan joko t tai y mallisesti|
-|---|kh|kaksoishaara|jakaantuu kolmeen suuntaan x-maisesti|
-|---|ky|kulmayhde|mutka|
 
-kaatokulmat jätevedelle
-
-|avain|putken halkaisija|kulma|
-|---|---|---|---|
-|---|200mm|7%|
-|---|250mm|6%|
-|---|300mm|5%|
-|---|400mm|3,5%|
-|---|500mm|3%|
-|---|600mm|2,5%|
-|---|700-800mm|2%|
-|---|1000mm|1,5%|
-|---|1200mm|1%|
+|diameter|angle(%)|flowrate|
+|---|---|---|
+|200mm|7%|2,5l/s|
+|250mm|6%|---|
+|300mm|5%|6l/s|
+|400mm|3,5%|9l/s|
+|500mm|3%|14l/s|
+|600mm|2,5%|25l/s|
+|700-800mm|2%|35l/s|
+|1000mm|1,5%|---|
+|1200mm|1%|---|
 
 material
 
