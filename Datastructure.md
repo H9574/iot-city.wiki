@@ -80,6 +80,22 @@ gravity sewers
 |1000mm|1,5%|0,10|---|
 |1200mm|1%|0,10|---|
 
+pressurized sewers
+
+In pressurized sewers flowrate is around 0,7-1,3 m/s. Best possible flowrate is 1,0 m/s. Lowest possible is 0,3-0,4 m/s, but there is huge change to sludge block the pipe.
+
+aptitude
+
+|id|aptitude|
+|---|---|---|
+|w|water|
+|h|heating|
+|c|cooling|
+|ca|compressed air|
+|sg|sewage|
+|r|rainwater|
+|st|steam|
+
 material
 
 |id|material|aptitude_id|
@@ -94,18 +110,6 @@ material
 |PP|polypropylene|w, c, r|
 |PVC|polyvinyl chloride|sg, r|
 |vr|cast iron|sg, r|
-
-aptitude
-
-|id|aptitude|
-|---|---|---|
-|w|water|
-|h|heating|
-|c|cooling|
-|ca|compressed air|
-|sg|sewage|
-|r|rainwater|
-|st|steam|
 
 ### Attribuuttimäärittely
 Apache Cassandra does not perform any checks on writes, so constraints are not possible right away with Cassandra.
