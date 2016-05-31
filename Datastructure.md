@@ -84,16 +84,16 @@ material
 
 |id|material|aptitude_id|
 |---|---|---|
-|Cu|kupari|kv, l, j, pi|
-|rst|ruostumaton teräs|kv, jv, sv, l, j, pi, h|
-|mp|mustaputki eli teräsputki|kv, jv, sv, l, j, pi, h|
-|mkmp|komposiitti eli monikerrosmuoviputki|kv, l, j|
-|PEH|kova eli korkeatiheyksinen polyeteeni|kv, jv, sv|
-|PEM|matalatiheyksinen polyeteeni|kv, jv, sv|
-|PEX|ristisiloitettu polyeteeni|kv, l, j|
-|PP|polypropeeni|kv, j, sv|
-|PVC|polyvinyylikloridi|jv, sv|
-|vr|valurauta|jv, sv|
+|Cu|copper|kv, l, j, pi|
+|rst|stainless steel|kv, jv, sv, l, j, pi, h|
+|mp|black steel pipe|kv, jv, sv, l, j, pi, h|
+|mkmp|composite|kv, l, j|
+|PEH|high-density polyethylene|kv, jv, sv|
+|PEM|low density polyethylene|kv, jv, sv|
+|PEX|cross-linked polyethylene|kv, l, j|
+|PP|polypropylene|kv, j, sv|
+|PVC|polyvinyl chloride|jv, sv|
+|vr|cast iron|jv, sv|
 
 aptitude
 
