@@ -66,7 +66,7 @@ durability
 |SN8|Heavily burdened area, example traffic area and street construction.|
 |SN16|Heaviest burdened area, example factories.|
 
-
+gravity sewers
 
 |diameter|angle|angle(%)|flowrate|
 |---|---|---|---|
@@ -84,28 +84,28 @@ material
 
 |id|material|aptitude_id|
 |---|---|---|
-|Cu|copper|kv, l, j, pi|
-|rst|stainless steel|kv, jv, sv, l, j, pi, h|
-|mp|black steel pipe|kv, jv, sv, l, j, pi, h|
-|mkmp|composite|kv, l, j|
-|PEH|high-density polyethylene|kv, jv, sv|
-|PEM|low density polyethylene|kv, jv, sv|
-|PEX|cross-linked polyethylene|kv, l, j|
-|PP|polypropylene|kv, j, sv|
-|PVC|polyvinyl chloride|jv, sv|
-|vr|cast iron|jv, sv|
+|Cu|copper|w, h, c, ca|
+|rst|stainless steel|w, sg, r, h, c, ca, st|
+|mp|black steel pipe|w, sg, r, h, c, ca, st|
+|mkmp|composite|w, h, c|
+|PEH|high-density polyethylene|w, sg, r|
+|PEM|low density polyethylene|w, sg, r|
+|PEX|cross-linked polyethylene|w, h, c|
+|PP|polypropylene|w, c, r|
+|PVC|polyvinyl chloride|sg, r|
+|vr|cast iron|sg, r|
 
 aptitude
 
 |id|aptitude|
 |---|---|---|
-|w|water-Käyttövesi|
-|h|heating-Lämmitys|
-|c|cooling-Jäähdytys|
-|ca|compressed air-Paineilma|
-|sg|sewage-Jätevesi|
-|r|rainwater-Sadevesi|
-|st|steam-Höyry|
+|w|water|
+|h|heating|
+|c|cooling|
+|ca|compressed air|
+|sg|sewage|
+|r|rainwater|
+|st|steam|
 
 ### Attribuuttimäärittely
 Apache Cassandra does not perform any checks on writes, so constraints are not possible right away with Cassandra.
