@@ -52,7 +52,7 @@ This is data structure of one measurement sample from one selected meter point.
 
 status
 
-|id|status|explanation|
+|id|status|
 |---|---|
 |1|on|
 |0|off|
