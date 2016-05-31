@@ -53,10 +53,10 @@ This is data structure of one measurement sample from one selected meter point.
 status
 
 |id|status|explanation|
-|---|---|---|
-|1|on||
-|0|off||
-|2|unknown||
+|---|---|
+|1|on|
+|0|off|
+|2|unknown|
 
 durability
 
@@ -64,6 +64,7 @@ durability
 |---|---|
 |SN4|Kevyemmin kuormitetut kohteet, esim. peltoputkitukset, viheralueet ja yksityisteiden liittymärummut|
 |SN8|Raskaammin kuormitetut kohteet, esim. liikennealueet, tien- ja kadunrakentaminen.|
+|SN16|Raskaammin kuormitetut kohteet, esim. liikennealueet, tien- ja kadunrakentaminen.|
 
 tyyppi
 
